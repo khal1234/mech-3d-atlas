@@ -4,7 +4,7 @@ from pathlib import Path
 from edition import A,read
 refs=Path('references')
 def sha(p):
-    return hashlib.sha256(p.read_bytes()).hexdigest()
+    return hashlib.sha256(p.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
 def rows(pattern):
     for f in sorted(refs.glob(pattern)):
         for n,line in enumerate(read(f).splitlines(),1):
