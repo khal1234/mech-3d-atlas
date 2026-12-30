@@ -1,0 +1,1 @@
+37|NPTEL · 10.3절 그림 10.6|https://archive.nptel.ac.in/content/storage2/courses/116102012/brakes/brake%20with%20short%20shoe.html|외접식 짧은 슈의 피벗 모멘트를 대조했습니다. 문헌의 마찰력 팔 b를 여기서는 s로 씁니다. a = μs가 되면 미끄럼 평형식의 분모가 0입니다. 자동차 내확식 슈의 배치는 다릅니다.

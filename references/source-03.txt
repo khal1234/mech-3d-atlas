@@ -1,0 +1,4 @@
+44|칸타브리아 대학교 · Topic 4 p.54|https://ocw.unican.es/pluginfile.php/2235/course/section/2128/topic_4.pdf#page=54|국부 항복 뒤의 응력 재분배 도해와 식에서 평면응력 소성역을 첫 항복 추정치의 두 배로 잡습니다. 도해 설명과 식을 대조했습니다. 원본 도판의 직접 캡처는 확보하지 못했습니다.
+44|ETH Zürich · 균열 앞 소성역|https://ethz.ch/content/dam/ethz/special-interest/baug/ibk/structural-mechanics-dam/education/femII/2020/Elastic-_Plastic%20Fracture_Method%20of%20Finite%20Elements%20II.pdf#page=24|두꺼운 시편의 중앙에서 두께 방향 구속이 커지는 이유에 적용했습니다. 모형의 표면과 중앙은 이상화한 양 극한입니다.
+44|Cambridge · 그림 3.1의 모드 구분|https://www.cambridge.org/core/books/abs/mechanics-and-reliability-of-films-multilayers-and-coatings/linear-elastic-fracture-mechanics/A57EE2BCB6EF1584D3632EFA6C92135C|세 가지 균열면 상대변위의 정의를 대조했습니다. 표점 이동량은 도해용이며 수치해석 변위가 아닙니다.
+36|KHK · 웜기어 설치와 추력 방향|https://khkgears.net/pdf/2023/worm-gears.pdf#page=6|회전과 나선의 방향에 따라 축추력 방향도 달라집니다. 도감은 한 방향의 구동 예이며 마찰계수는 설정값입니다.

@@ -1,0 +1,6 @@
+8|ISIJ International · Fig. 1, 4, 5|https://www.jstage.jst.go.jp/article/isijinternational/60/12/60_ISIJINT-2020-290/_html/-char/en|사례의 빌릿 120 mm와 롤 간극 105 mm, 이송각 8° 및 플러그 위치를 참조했다. 실제 타원화와 접촉 미끄럼은 그림과 다르므로 모형의 속도비는 예시다.
+11|Thermo-Mechanical Processing · Fig. 11.18|https://sistemas.eel.usp.br/docentes/arquivos/984972/LOM3004/ConformacaoMecanica.pdf#page=31|직접 압출의 다이 앞 정체 영역과 간접 압출의 움직이는 다이·중공 램·막힌 끝을 구분한다. 하중 크기를 실측한 자료는 아니다.
+44|KhAI · 그림 1.111|https://k102.khai.edu/files/mechanics-of-materials/Physical%20Principles%20of%20Structural%20Materials%20Selection.pdf#page=114|원형 파단면의 비치마크와 고배율의 줄무늬를 구분한다. 시연에서 800회마다 찍는 표점은 실제 줄무늬의 개수가 아니다.
+44|Union College · p.35|https://rbb.union.edu/courses/mer419/content/data/Lectures/MER419%20L01%20Fatigue%20Review%20I.pdf#page=35|균열 진전 곡선의 중간 구간에서 Paris 관계를 읽는다. 4,000회와 계수는 도감의 예시다.
+59|Georgia Tech · 핀 열전달 도해|https://minds.gatech.edu/Teaching/ME_6300/Class%20lectures.pdf#page=69|핀 끝의 단열 조건과 옆면의 대류를 구분한다.
+59|MIT · 단열 끝단 핀 예제|https://web.mit.edu/randrews/www/energy/2.005/PS6S.PDF#page=6|끝단 온도와 축 방향 온도 분포를 검산하는 식을 참조한다.

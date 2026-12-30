@@ -1,0 +1,61 @@
+1|MIT · 그림 10.7|https://web.mit.edu/2.810/www/files/lectures/lec18-casting-2016.pdf#page=11|탕구계와 압탕의 상대 위치 및 압탕의 보급 역할을 확인한다. 실제 응고 시간은 별도다.
+2|NJIT · p.63|https://mie.njit.edu/sites/mie/files/me215-12-fall2017.pdf#page=63|발포 모형에 피복을 입힌 후 모래로 지지하는 6단계 도해다. 탈랍 시점과 섞지 않는다.
+3|NADCA · p.95|https://cwmdiecast.com/wp-content/uploads/2020/06/Die-Casting-Prod-Design-NADCA-min.pdf#page=95|닫힌 금형에서 구즈넥을 거쳐 노즐로 밀어 올리는 열가압실의 순서를 본다.
+4|Portland State · 그림 11.23 전반|https://web.cecs.pdx.edu/~wernc/ME240F20/files/ME240%20Lecture%203%208ed.pdf#page=68|중앙 탕구와 수평 공동이 있는 반원심주조 형상이다. 중공관은 다른 구성이다.
+5|Hitchiner · CLA 공정 도해|https://www.hitchiner.com/countergravity-casting-services|감압 흡상 방식의 장치 구성을 확인한다. 도감의 높이·손실 가정은 이 도해가 검증하지 않는다.
+6|MIT · p.9|https://web.mit.edu/2.810/www/files/lectures/lec18-casting-2016.pdf#page=9|분할 모형의 중자 받침과 주형 조립 순서를 본다. 구배 수치는 별도다.
+7|Virginia Tech · 그림 1.4|https://vtechworks.lib.vt.edu/server/api/core/bitstreams/698c80e4-6056-4b46-b218-fc5c3e8e4fd5/content#page=20|롤과 띠재의 상대속도 및 마찰 방향이 바뀌는 위치를 맞춘다.
+8|Cambridge · p.1|https://api.repository.cam.ac.uk/server/api/core/bitstreams/7df13b9b-7347-44c6-8b7e-07cd55a685df/content#page=1|주롤과 맨드릴 사이에서 고리 벽을 누르는 배치를 본다. 두께와 지름은 체적 조건으로 따로 검산한다.
+9|Sendzimir · p.5|https://sendzimir.com/wp-content/uploads/2024/05/Intro-to-Sendzimir-Rolling-Mills-Ch-04-ZR-ZS-Mills.pdf#page=5|12단의 1·2·3열 롤 배치를 대조한다. 탠덤 속도는 포함하지 않는다.
+10|NJIT · 그림 16-12|https://mie.njit.edu/sites/mie/files/me215-16-fall2017.pdf#page=23|금형 단계별 중간품과 트리밍 전 플래시를 구분한다.
+11|OhioLINK · 그림 1|https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1177531918&disposition=inline#page=13|평다이와 무윤활 조건의 직접·간접 압출 단면에서 사역대와 공구를 구분한다.
+12|OhioLINK · p.78|https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1487842372897247&disposition=inline#page=78|누름판 아래의 재료가 원통으로 유입되는 경로를 짚는다. 에릭슨 시험과는 경계 조건이 다르다.
+13|University of Florida · p.5|https://web.mae.ufl.edu/designlab/lab%20assignments/sheet_metal.pdf#page=5|분리된 조각이 제품인 경우와 구멍이 필요한 경우를 구별한다.
+14|AGH · p.5|https://home.agh.edu.pl/~nmos1/TPCP/TPCP-L8_TPCP_Sintering.pdf#page=5|입자 표면과 입계 중 물질을 공급하는 위치를 구분한다. 목의 성장 자체로 치밀화를 결론내릴 수 없다.
+15|분말 야금 · 단방향/양방향 압축 개요|https://en.wikipedia.org/wiki/Powder_metallurgy|단방향과 양방향 압축의 밀도 분포 차이를 도감의 색 분포와 비교한다.
+16|LyondellBasell · p.3|https://www.lyondellbasell.com/globalassets/lyb/our-solutions/products/documents/polymers-technical-literature/blown_film_problems.pdf#page=3|다이, 에어링, 버블, 접힘 프레임, 닙과 평평한 막을 순서대로 따라간다.
+17|UC San Diego · p.12|https://meyersgroup.ucsd.edu/literature_reviews/2021/Joshua%20Pelz%20Literature%20Review%20Final.pdf#page=12|분말 공급과 도포, 국소 분사 순서를 대조한다. 레이저 소결은 별도다.
+18|University of Washington · p.6|https://courses.washington.edu/me355b/notes/machining.pdf#page=6|직교절삭 모델에서 전단면과 공구 경사면을 분리한다. 경사절삭의 측방 유동은 범위 밖이다.
+19|Sandvik Coromant · BUE 사진|https://www.sandvik.coromant.com/fi-fi/knowledge/threading/thread-turning/troubleshooting-thread-turning|날끝에 붙은 금속과 날이 떨어져 나간 결손의 차이를 확인한다.
+20|Sandvik Coromant · p.71|https://cdn2.sandvik.coromant.com/files/a53b485b-be0f-019d-8100-3f0d1619b9fa/352d53f4-48bd-4e8b-9365-02c4ba3e4319/c-2920-034.pdf#page=71|여유면의 마멸 폭 VB를 표시한 부위를 기준으로 삼는다. KT는 깊이를 재는 단면이 필요하다.
+21|Sandvik Coromant · p.34|https://www.sandvik.coromant.com/api/publications/view?fileName=C-1020-18.pdf&url=92df68b7-b8c0-494d-b290-e27f540b5885.pdf#page=34|척을 향한 이송과 멀어지는 이송에 필요한 날 방향을 확인한다. 간섭 여유는 장면 치수에서 따로 판정한다.
+22|BIET · 그림 44|https://bietdvg.edu/media/department/ME/data/learning-materials/WORKSHOP_AND_MACHINE_SHOP.pdf#page=35|드릴 형상, 리머로 다듬는 목적, 탭으로 내는 나사산을 구분한다.
+23|Sandvik Coromant · p.91|https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/downloads/global/technical%20guides/en-gb/c-2920-034.pdf#page=91|진입 시 하향 절삭은 두꺼운 쪽, 상향 절삭은 두께가 0인 쪽에서 시작한다.
+24|Gear Technology · 그림 1a와 1b|https://www.geartechnology.com/ext/resources/issues/0313x/gt0313.pdf#page=90|호브와 소재의 연동 회전을 기준으로 삼는다. 예제의 잇수와 시안 잇수를 구분한다.
+25|University of Tennessee · 그림 11|https://mtrc.utk.edu/wp-content/uploads/sites/45/2020/08/manu_142_11_110801.pdf#page=11|주축 속도에 따른 안정 영역을 읽는 자료다. 자동 공구교환 메커니즘과 분리한다.
+26|Portland State · p.25|https://web.cecs.pdx.edu/~wernc/ME240F20/files/ME240%20Lecture%206%208ed.pdf#page=25|센터리스 연삭 중 관통 이송과 반경 방향 진입의 차이를 판정한다.
+27|TWI · p.4|https://www.twi-global.com/technical-knowledge/fsw-symposium-papers/FSWSymposia-200409-7BPaper01.pdf#page=4|마찰교반 공구의 어깨와 핀의 위치, 소재 고정 방향을 확인한다. 방전가공에는 적용하지 않는다.
+28|Fairfield · p.1|https://www.faculty.fairfield.edu/wdornfeld/ME311/PowerScrews.pdf#page=1|한 바퀴를 펼친 나사산의 높이와 마찰력을 대조한다. 볼스크루의 실효율 자료는 별도다.
+29|NASA-STD-5020B · 그림 20|https://standards.nasa.gov/system/files/tmp/2025%20-01-05%20NASA-STD-5020B%20Final%20-Revalidated.pdf#page=71|분리 하중을 지난 상태와 볼트 항복을 구별한다. 재료가 항복한 뒤에 탄성식을 연장하지 않는다.
+30|Fairfield · p.4 예제 1|https://www.faculty.fairfield.edu/wdornfeld/ME312/WELDED%20JOINTS.pdf#page=4|볼트군에 작용하는 모멘트와 직접 전단을 구분해 벡터 방향을 확인한다.
+31|Michigan State · p.28|https://www.egr.msu.edu/classes/me471/thompson/handout/class15_2005SExamPreparation.pdf#page=28|회전 시편에 고정 방향 굽힘 하중이 작용하는 시험기의 위치 관계를 본다. 회전당 주기는 별도 검산한다.
+32|UCF · ASME 논문 p.2|https://momrg.cecs.ucf.edu/wp-content/uploads/2019/05/Keller-S.-and-Gordon-A.-P.-2010-Stress-Approximation-Technique-for-Helical-Compression-Springs-Subjected-to-Lateral-Loading.pdf#page=2|나선 곡률에 의한 내측 응력 증가의 위치를 확인한다. 축하중 수치에 횡하중 실험치를 옮기지 않는다.
+33|SKF · 배열 도해 그림 27 등|https://www.skf.com/us/products/super-precision-bearings/angular-contact-ball-bearings/designs-and-variants|앵귤러 콘택트 볼베어링의 하중선으로 정면·배면을 구분한다. 테이퍼 롤러 실물 형상은 추가 대조가 필요하다.
+34|KHK · 작용선 도해|https://khkgears.net/new/gear_knowledge/gear-nomenclature/line-of-action.html|접촉점이 움직이는 직선과 기어 외곽의 이동을 구분한다.
+35|MIT OCW · p.3|https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/6fcf427f31fad85679d804368004b58f_24gear_notes.pdf#page=3|태양·유성·링기어의 상대 배치와 맞물림점 속도를 연결한다.
+36|KHK · p.3|https://khkgears.net/pdf/helical-tech.pdf#page=3|비틀림 방향과 회전 방향에 따른 헬리컬기어 축추력 방향을 대조한다. 베벨과 웜은 별도다.
+37|UPC 강의 프로젝트 · p.4|https://web.cimne.upc.edu/users/xmartinez/MAE656/06-Project/Christopher%20Gioia%20-%20Drum%20Brake.pdf#page=4|드럼 안의 리딩 슈와 액추에이터 위치를 구별한다. 자기록킹 한계식의 검증 자료는 아니다.
+38|Abaqus 강의자료 · 6.2절|https://ceae-server.colorado.edu/v2016/books/gsa/ch06s02.html|비원형 단면의 뒤틀림과 개방·폐쇄 단면의 제약 차이를 확인한다.
+39|Union College · p.36|https://rbb.union.edu/courses/FEReview/Stress%20Analysis%20Review.pdf#page=36|플랜지와 복부를 잇는 전단흐름과 단면 내 전단응력 분포를 구분한다.
+40|Purdue · p.1|https://www.purdue.edu/freeform/me323/wp-content/uploads/sites/2/2022/08/stress_transformation02-1.pdf#page=1|실제 요소의 회전각과 모어원에서 대응하는 두 배 각을 확인한다.
+41|Purdue · p.4|https://www.purdue.edu/freeform/me323/wp-content/uploads/sites/2/2019/11/Lecture30_annotated.pdf#page=4|원통을 가로·세로로 잘랐을 때 압력이 작용하는 투영면과 벽 단면을 비교한다.
+42|Purdue · p.9|https://web.ics.purdue.edu/~gonza226/ME323/Lecture-39.pdf#page=9|네 지지조건의 좌굴 모양과 유효길이의 대응을 확인한다.
+43|University of Illinois · 그림 4.11|https://solidification.mechanical.illinois.edu/Figures/chap4/Fig_4_11.pdf#page=1|주응력 공간의 원기둥과 평면에 그린 항복 경계를 별개의 시점으로 판정한다.
+44|University of Illinois · p.18|https://fcp.mechse.illinois.edu/files/2014/07/5-Multiaxial-Fatigue.pdf#page=18|열림, 면내 미끄럼, 면외 전단을 균열 전선에 대한 상대 변위로 구분한다.
+45|KIT · 그림 2.21|https://publikationen.bibliothek.kit.edu/1000180606/163034845#page=75|선형 사각형 요소가 순수 굽힘을 묘사할 때 생기는 전단 잠김을 확인한다. CST와의 수치 비교는 별도다.
+46|FE Reference Handbook · p.73|https://sce.uhcl.edu/Akladios/Magdy%20Akladios%20Website/Classes/INDE%203333-Engineering%20Economy%20I/fe_reference_handbook.pdf#page=73|면 절편과 입방정계 결정면을 좌표축에 맞춘다.
+47|MIT OCW · 강의 8 p.3|https://ocw.mit.edu/courses/3-40j-physical-metallurgy-fall-2009/MIT3_40JF09_lec08.pdf#page=3|전위가 석출물 사이에서 휘고 우회하는 경로를 본다.
+48|KhAI · p.109|https://k102.khai.edu/files/mechanics-of-materials/Physical%20Principles%20of%20Structural%20Materials%20Selection.pdf#page=109|국부 수축과 시편 내부 공극, 파면의 관계를 확인한다. 복합재 실험은 별도다.
+49|Cambridge · 강의 TTT 도해|https://www.phase-trans.msm.cam.ac.uk/2026/TTT.html|시간 의존 변태와 마텐자이트 시작 온도를 나누어 읽는다. 실제 연속 냉각 조직의 정량값은 미확정이다.
+50|LSU · p.33|https://www.tc.lsu.edu/eng/docs/FE-Exam-Review/fe-review-dynamics-2019.pdf#page=33|두 속도에 그은 수선의 교점을 슬라이더 크랭크 순간중심과 대응한다.
+51|Texas A&M · 그림 10.32|https://sibor.physics.tamu.edu/wp-content/uploads/sites/15/2023/10/chapter10HASversion5-1-5HAS-shortend-1extra.pdf#page=58|피벗 주위 토크와 각운동량의 방향 변화로 세차를 본다. 코리올리는 다른 운동이다.
+52|West Virginia University · p.8|https://community.wvu.edu/~bpbettig/MAE340/Lecture_5_Vibration_Suppression.pdf#page=8|외력 가진에서 지지대로 전달되는 힘을 본다. 기초 변위 가진과 출력 정의를 구분한다.
+53|Penn State · 동흡진기 시연|https://www.acs.psu.edu/drussell/Demos/absorber/DynamicAbsorber.html|보조 질량을 조율했을 때 주계의 응답이 줄어드는 현상을 본다. 축의 위험속도는 별개다.
+54|Northwestern · Modern Robotics 5.3절|https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/|팔을 폈을 때 야코비안의 계수와 가능한 말단 속도 방향을 비교한다.
+55|Oriental Motor · p.6|https://www.orientalmotor.com/products/pdfs/SteppingMotors/SectionBIntro_B2-B42.pdf#page=6|한 상에서 다음 상으로 전환할 때 고정자와 회전자 치의 상대 위치를 확인한다.
+56|Rose-Hulman · 실험 4 p.1|https://www.rose-hulman.edu/~adams1/courses/es212/labs/Lab_4.pdf#page=1|단면이 바뀌는 수평 관과 압력 계측 지점을 구분한다. 공동 발생의 직접 증거는 아니다.
+57|Purdue · p.2|https://engineering.purdue.edu/~wassgren/teaching/ME30900/NotesAndReading/PipeFlows_Introduction_LectureNotes.pdf#page=2|균일한 입구 속도에서 벽 경계층이 발달하는 구간을 본다. 원주 후류는 별도다.
+58|NASA Glenn · Otto 사이클 선도|https://www.grc.nasa.gov/www/K-12/BGP/otto.html|피스톤 위치와 압축·팽창의 압력 및 체적 변화를 연결한다. 브레이튼에는 적용하지 않는다.
+59|New Mexico State · Q2 도해|https://mae.nmsu.edu/_files/Fall2019_Thermal%20Science_QE.pdf#page=2|평행 직사각형의 치수와 형상계수 도표를 대응시킨다. 핀의 온도장 자료는 별도다.
+60|NASA Glenn · 유도항력 도해|https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/|날개 끝에서 이어지는 와류와 하향 흐름을 본다. 실속의 직접 근거는 아니다.
+61|NASA Glenn · CDV 노즐 검증 문제|https://www.grc.nasa.gov/WWW/wind/valid/cdv/cdv.html|확산부 안에 수직충격파가 있는 조건과 없는 조건을 분리한다.

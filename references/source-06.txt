@@ -1,0 +1,2 @@
+41|University of Illinois · Pressure Vessels|https://mechref.engr.illinois.edu/sol/pressure.html|원주응력과 축응력의 두 평형식을 대조했습니다. r/t=40에서 박벽 근사를 사용합니다. 도판의 제목과 연결 위치는 확인했지만 PNG 원본은 열리지 않았습니다.
+46|Cambridge DoITPoMS · Examples of lattice planes|https://www.doitpoms.ac.uk/tlplib/miller_indices/lattice_examples.php|입방체 대각선을 지나는 (110)과 FCC 조밀면 (111)의 설명을 대조했습니다. 예시의 면과 원자 중심을 비교하되 그림의 투영각은 고정하지 않았습니다.

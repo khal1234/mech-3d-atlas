@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+atlas-proof/
+proof/
+공정연출.html
+기계공학-3D-도감-통합판.html
+입력변화검사.md
+모형변화검사.md
+.DS_Store
+Thumbs.db

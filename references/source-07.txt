@@ -1,0 +1,1 @@
+6|The Open University · Sand casting|https://www.open.edu/openlearn/science-maths-technology/engineering-technology/manupedia/sand-casting|공정 2번의 모형 인출과 4번의 중자 조립 순서를 반영했습니다. 사각 중자, 지지턱 형상, 80 mm 높이는 도감 예시입니다.

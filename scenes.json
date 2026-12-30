@@ -1,0 +1,246 @@
+{
+  "1": [
+    "gating-riser",
+    "사형 주조 전 과정: 탕구계·압탕 응고·3대 주조 결함"
+  ],
+  "2": [
+    "expendable-mold",
+    "인베스트먼트와 로스트 폼 주조"
+  ],
+  "3": [
+    "die-casting",
+    "냉가압실식 vs 열가압실식 다이캐스팅과 형체력"
+  ],
+  "4": [
+    "centrifugal-casting",
+    "진원심주조 중공관 vs 반원심주조"
+  ],
+  "5": [
+    "vacuum-ceramic-casting",
+    "감압 흡상과 세라믹형 상부 주입"
+  ],
+  "6": [
+    "mold-draft-core",
+    "주형 분할면·구배(Draft)와 중자(Core)·언더컷"
+  ],
+  "7": [
+    "flat-backup-rolling",
+    "평압연 중립점 마찰 역전과 2단·4단 백업 롤"
+  ],
+  "8": [
+    "seamless-ring-rolling",
+    "만네스만 회전 천공 vs 링 압연"
+  ],
+  "9": [
+    "cluster-tandem-rolling",
+    "다단 클러스터(센지미어) 압연기와 직렬(탠덤) 연속 압연"
+  ],
+  "10": [
+    "forging-flash-grain",
+    "형단조 플래시 교축과 단류선(단조 vs 절삭)"
+  ],
+  "11": [
+    "extrusion-drawing",
+    "직접·간접 압출(사역대)과 관재 플러그 인발"
+  ],
+  "12": [
+    "sheet-forming-fld-cupping",
+    "딥 드로잉 압축 주름·인장 찢어짐과 에릭슨 성형성 시험(FLD)"
+  ],
+  "13": [
+    "shearing-bending-springback",
+    "피어싱·블랭킹 전단 간극(버·파단면)과 V-굽힘 스프링백"
+  ],
+  "14": [
+    "pm-sinter-am",
+    "소결 목의 성장과 입자 간 거리"
+  ],
+  "15": [
+    "powder-press",
+    "분말을 한쪽과 양쪽에서 누를 때"
+  ],
+  "16": [
+    "plastics-blownfilm-blowmold",
+    "블로운 필름(Blown Film) 수직 기포 압출과 중공 블로우 성형"
+  ],
+  "17": [
+    "binder-jetting",
+    "바인더 분사와 레이저 소결"
+  ],
+  "18": [
+    "orthogonal-oblique-cutting",
+    "직교절삭 전단각 vs 3차원 경사절삭"
+  ],
+  "19": [
+    "chip-bue-feedmarks",
+    "칩의 3유형·구성인선과 노즈 반경 이송 자국"
+  ],
+  "20": [
+    "tool-wear-coating",
+    "공구 마멸(VB·KT)·절삭 온도장과 다층 피복 인서트"
+  ],
+  "21": [
+    "turning-threading-boring",
+    "선반 외경·보링과 다중 패스 동기 나사 절삭"
+  ],
+  "22": [
+    "drilling-reaming-tapping",
+    "트위스트 드릴·치즐 에지와 리밍·동기 태핑"
+  ],
+  "23": [
+    "milling-up-down-axes",
+    "상향·하향 밀링(백래시 끌림)과 평·정면 밀링"
+  ],
+  "24": [
+    "gear-hobbing-forming",
+    "기어 창성 호빙(다회전 연속) vs 총형커터 분할 절삭"
+  ],
+  "25": [
+    "machining-center-chatter",
+    "머시닝센터 자동공구교환(ATC)과 공작기계 재생 채터·안정 선도"
+  ],
+  "26": [
+    "grinding-centerless-honing",
+    "센터리스 연삭 이송각과 실린더 호닝 교차 무늬"
+  ],
+  "27": [
+    "nonconv-edm-fsw-welding",
+    "비접촉 방전가공(EDM)과 마찰교반용접(FSW)·용접 열영향부(HAZ)"
+  ],
+  "28": [
+    "power-screw-selflock",
+    "동력나사 리드각과 자립·볼스크루 효율"
+  ],
+  "29": [
+    "bolt-preload-stiffness",
+    "볼트 예압과 접합부 강성 삼각형(외력 분담비 C)"
+  ],
+  "30": [
+    "eccentric-fastener-shear",
+    "편심 하중 볼트·용접군의 직접+비틀림 전단 합성"
+  ],
+  "31": [
+    "shaft-fatigue-keyway",
+    "회전축 교번 굽힘·정적 비틀림 피로와 응력집중"
+  ],
+  "32": [
+    "helical-spring-wahl",
+    "코일 스프링 단면 전단 중첩과 Wahl 곡률계수"
+  ],
+  "33": [
+    "rolling-bearing-contact",
+    "구름베어링 접촉각과 배면(DB)·정면(DF) 조립"
+  ],
+  "34": [
+    "involute-gear-mesh",
+    "인볼류트 스퍼기어 맞물림·작용선과 언더컷 간섭"
+  ],
+  "35": [
+    "planetary-gear-train",
+    "유성기어열(선·유성·캐리어·링) 동력 분기와 변속비"
+  ],
+  "36": [
+    "gear-3d-force-types",
+    "스퍼·헬리컬·베벨·웜기어와 3차원 맞물림 분력"
+  ],
+  "37": [
+    "clutch-brake-selfenergizing",
+    "드럼 브레이크 자기배력·자기록킹과 원판 클러치"
+  ],
+  "38": [
+    "torsion-warping-thinwall",
+    "원형축 vs 사각축 뒤틀림(Warping)과 박벽관 전단흐름"
+  ],
+  "39": [
+    "ibeam-bending-shearflow",
+    "I형보 굽힘응력과 복부·플랜지 전단흐름"
+  ],
+  "40": [
+    "stress-cut-mohr3d",
+    "경사 절단면 응력 변환과 모어원 동기"
+  ],
+  "41": [
+    "vessel-eccentric-combined",
+    "박벽 압력용기 두 절단 방향(σθ = 2σz)과 편심 압축 핵"
+  ],
+  "42": [
+    "column-buckling-modes",
+    "오일러 기둥 좌굴 4대 지지 경계조건과 유효길이 KL"
+  ],
+  "43": [
+    "yield-surfaces-vonmises",
+    "3차원 주응력 공간의 Tresca 육각기둥 vs von Mises 원기둥"
+  ],
+  "44": [
+    "fracture-modes-fatigue",
+    "파괴역학 균열 3모드(I·II·III)와 피로 균열 진전"
+  ],
+  "45": [
+    "fem-cst-q4-locking",
+    "유한요소 CST 전단 잠김(Shear Locking) vs Q4 요소 수렴"
+  ],
+  "46": [
+    "crystal-cells-miller",
+    "BCC·FCC·HCP 충전율과 FCC 결정면"
+  ],
+  "47": [
+    "dislocation-strengthening",
+    "칼날전위(Edge Dislocation) 활주와 석출물 강화"
+  ],
+  "48": [
+    "tensile-necking-composites",
+    "인장 네킹(컵앤콘) vs 섬유강화 복합재 이방성"
+  ],
+  "49": [
+    "fe-c-ttt-martensite",
+    "Fe–C 상태도와 급랭 조직"
+  ],
+  "50": [
+    "instant-center-mechanisms",
+    "구름 바퀴·슬라이더-크랭크의 순간회전중심(IC)"
+  ],
+  "51": [
+    "gyroscope-coriolis-3d",
+    "자이로스코프 세차운동과 회전판 코리올리 가속도"
+  ],
+  "52": [
+    "sdof-phase-isolation",
+    "1자유도 공진·위상 반전과 진동 절연(r > √2)"
+  ],
+  "53": [
+    "tuned-absorber-whirling",
+    "2자유도 동흡진기(TMD)와 회전축 위험속도(Whirling)"
+  ],
+  "54": [
+    "robot-dh-kinematics",
+    "다관절 로봇 정기구학(D-H 좌표계)과 특이점"
+  ],
+  "55": [
+    "actuator-stepper-leadscrew",
+    "스테퍼/BLDC 전자기 회전과 볼스크루 직선 이송"
+  ],
+  "56": [
+    "venturi-egl-cavitation",
+    "벤투리관 EGL/HGL 수두선과 캐비테이션"
+  ],
+  "57": [
+    "pipe-bl-separation",
+    "원관 경계층 발달(포물면)과 원주 후류 박리"
+  ],
+  "58": [
+    "thermo-cycles-3d",
+    "이상 오토 사이클과 브레이튼 사이클"
+  ],
+  "59": [
+    "fin-conduction-viewfactor",
+    "방열 핀 3D 온도 구배와 복사 형태계수 F₁₂"
+  ],
+  "60": [
+    "wingtip-vortex-stall",
+    "3차원 유한날개 익단 와류와 받음각 실속"
+  ],
+  "61": [
+    "supersonic-cd-nozzle",
+    "수축-확산(De Laval) 초음속 노즐과 수직충격파"
+  ]
+}

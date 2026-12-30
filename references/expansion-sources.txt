@@ -1,0 +1,54 @@
+1.19.4|Penn State · Fig. 1|스크루가 계량과 사출을 번갈아 하는 원리와 금형 위치|https://zeus.plmsc.psu.edu/~manias/MatSE447/17_InjectionMolding.pdf#page=1
+3.10.7|University of Washington · p.4|두 주축 방향 처짐을 따로 계산하고 중립축 방향을 구하는 관계|https://courses.washington.edu/me354a/Unsym.pdf#page=4
+4.5.3|Florida International University 강의자료 · 그림 1.9-1|탄성 완전소성 원형축의 제하 전·후 전단응력 분포|https://web.eng.fiu.edu/LEVY/images/EGM5615/EGM5615%20teaching%20notes.pdf#page=35
+10.3.5|University of Iowa · p.31 그림 2.22|정상 강체회전으로 생긴 등압면의 단면과 입체 형상|https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/2025-01/Chapter%202---58160-2024_final.pdf#page=31
+11.3.2|Penn State 강의 그림 모음 · 그림 4.3|물의 입체 상태곡면과 평면 투영의 연결선|https://personal.ems.psu.edu/~brune/m431/m431ch5figures.pdf#page=2
+11.3.2|Binghamton · 그림 20|반데르발스 환산 등온선의 Maxwell 등면적 조건입니다. 환산온도 0.95에서 공존압력을 별도 대조합니다.|https://bingweb.binghamton.edu/~suzuki/ThermoStatFIles/16-5_PT_van_der_Waals_equation_of_state.pdf#page=53
+13.5.3|NASA NTRS · 그림 1.1|델타익 윗면의 주·부 와류 위치. 붕괴 시각이나 각도는 이 그림만으로 미확정|https://ntrs.nasa.gov/api/citations/19910010749/downloads/19910010749.pdf#page=38
+13.5.3|NASA NTRS 19900008242 · p.19|받음각이 증가하면 붕괴 위치가 앞쪽으로 옮겨가고 와류 핵의 폭이 증가하는 경향을 반영했습니다. 절대 위치와 속도는 개념도입니다.|https://ntrs.nasa.gov/api/citations/19900008242/downloads/19900008242.pdf#page=19
+1.15.11|Basic Manufacturing Processes · p.40|플러그 없는 인발, 고정 플러그, 부동 플러그 및 이동 심봉의 배치. 동일한 외경에서의 벽 두께는 추가 계산한다.|https://imechanica.egr.uh.edu/sites/default/files/BASIC%20MANUFACTURING%20PROCESSES%20Questions%20and%20answers%2007%20JuLY%202013.pdf#page=40
+1.24.12|McMaster-Carr · Keyway Broaches|부시와 심의 위치, 점차 높아지는 날이 키홈을 가공하는 원리. 경로와 단면 치수는 별도 설계한다.|https://www.mcmaster.com/products/keyway-broaches/
+1.16.6|São Paulo 대학 수록 교재 · 그림 11.64 및 11.65|관의 밀봉 뒤 가압과 축 방향 공급이 겹치는 구간, 접촉부와 얇아지는 위치를 구별한다.|https://sistemas.eel.usp.br/docentes/arquivos/984972/LOM3004/ConformacaoMecanica.pdf#page=88
+1.16.0|Dayton · Progressive Die, p.3|스트립 이송 방향, 피치와 파일럿, 절단 위치가 하나의 그림에서 연결된다.|https://mentor.khai.edu/pluginfile.php?amp%3Bforcedownload=1&file=%2F88569%2Fmod_folder%2Fcontent%2F0%2Fdayton_tech-stamping.pdf#page=3
+2.13.3|KhAI · 중간축 하중 모식도, p.59|한 중간축의 두 기어 하중과 수평·수직면 굽힘을 나누는 예다. 베어링 종류와 축하중 구속은 따로 설정한다.|https://dspace.library.khai.edu/xmlui/bitstream/handle/123456789/8203/Heavy_Single_Part2.pdf?isAllowed=y&sequence=1#page=59
+5.5.2|University of Memphis · Grid Equations, p.2|격자 부재의 수직 변위와 비틀림·굽힘 회전 자유도를 국부축에 놓는 방법.|https://www.ce.memphis.edu/notes/presentations/chapter_05b.pdf#page=2
+6.8.3|Wright State · 단결정 슬립, p.13|인장축과 슬립면 법선, 슬립 방향의 기하를 함께 보는 그림. 임계분해전단응력이 같을 때 우선 순위가 정해진다.|https://cecs.wright.edu/~rsrin/Courses/ME370-570/Winter%202002/Chapter-7.pdf#page=13
+7.12.8|Purdue · 원통좌표 나선 궤적, p.36|나선 위 점에 붙은 반경 방향 단위벡터와 공간 곡선을 대응시킨다.|https://engineering.purdue.edu/ME562/bajaj562chpt2.pdf#page=36
+8.8.1|Penn State · 자유단 막대의 비틀림 시연|양끝이 자유로운 직사각형 막대의 절점과 각변위 비교. 원형축의 정량 고유진동수로 바로 쓰지 않는다.|https://www.acs.psu.edu/drussell/Demos/Torsional/torsional.html
+9.7.0|NI · Incremental Encoders, 그림 2|두 신호 사이의 전기적 위상차와 회전 방향. 물리 센서 간격을 축 한 바퀴의 90도로 읽지 않는다.|https://www.ni.com/en/support/documentation/supplemental/21/using-quadrature-encoders-with-e-series-daq-boards.html
+10.6.5|UCSB · 그림 P4.8|스프링클러에 탄 관찰자와 고정 관찰자가 보는 출구 속도의 벡터합.|https://sites.me.ucsb.edu/~mclean/me152a/homework/hw_5.pdf#page=2
+12.5.2|Portland State · 구의 비정상 열전도|대류 냉각을 받는 구의 중심과 표면 온도 차이를 본다. 긴 원통은 다른 해를 사용한다.|https://web.cecs.pdx.edu/~gerry/heatAnimations/sphereTransient/
+12.5.2|New Mexico · 과도전도 해 요약표 p.10|구의 1−λ cot λ = Bi 조건과 반경 방향의 사인 급수 계수를 대조했습니다.|https://www.unm.edu/~megrad/Heat/Fall_2011.pdf#page=10
+1.19.8|ARM · 설계 지침 그림 1|가열 중 두 축의 회전과 속도비 조절입니다. 벽 두께는 예측하지 않습니다.|https://www.rotomolding.org/design-guide-pt1-ch2
+1.15.4|Materials 11, 1517 · 그림 6|지지부에서 흐름이 나뉘고 접합실을 통과하는 네 단면의 해석입니다. 접합 강도에는 적용하지 않습니다.|https://www.mdpi.com/1996-1944/11/9/1517
+1.16.7|IJMS · 전단 스피닝 사인 법칙|심봉의 반각에 따른 이상 두께 관계를 썼습니다. 일반 스피닝의 두께를 구하는 관계는 아닙니다.|https://www.sciencedirect.com/science/article/pii/S0890695521001553
+1.16.7|MIT · 판재 성형 p.60|심봉과 원판이 함께 돌고 한쪽에서 롤러가 누르는 배치입니다.|https://web.mit.edu/course/2/2.810/www/files/lectures/lec9-sheet-metal-2019.pdf#page=60
+1.16.7|JMMP 8, 19 · 스피닝 구성도|원판과 뒷받침, 롤러 경로를 구별합니다. 주름이 시작되는 조건은 소재마다 다릅니다.|https://www.mdpi.com/2504-4494/8/1/19
+1.19.1|Kaunas 공대 · 단축 압출기 p.41|호퍼에서 다이까지의 배치와 가열부입니다. 개별 펠릿 궤적을 측정한 그림은 아닙니다.|https://epubl.ktu.edu/object/elaba%3A95804446/95804446.pdf#page=41
+1.19.1|SUST · 압출기 구역 그림|고체 이송, 용융 전이, 계량 구역을 구별합니다.|https://repository.sustech.edu/bitstream/handle/123456789/8885/Research.pdf?isAllowed=y&sequence=3#page=1
+1.20.3|Monash · 6.1절|돌출 형상과 지지 구조의 관계입니다. 특정 출력 각도의 한계를 모든 재료에 적용하지 않습니다.|https://www.monash.edu/__data/assets/pdf_file/0004/1684849/Section-6-_-FDM-Printing-Basics.pdf#page=2
+1.20.3|Northern Arizona · FDM|방향 선택과 지지재 제거 자국을 함께 봅니다.|https://nano.nau.edu/knowledge-base/techniques/additive-manufacturing-fdm/
+1.20.4|Formlabs · Inverted stereolithography|투명한 바닥 아래의 광원과 아랫면에 새 층이 형성되는 역배치입니다.|https://formlabs.com/uk/blog/ultimate-guide-to-stereolithography-sla-3d-printing/
+1.24.18|Gear Technology · 그림 3의 크라운 기어 위 절삭날 자취|페이스 밀링에서 날이 그리는 원호의 반지름과 커터 반지름이 일치합니다. 이 관계를 페이스 호빙에 적용하지 않습니다.|https://www.geartechnology.com/a-practical-approach-for-modeling-a-bevel-gear
+1.24.18|Gear Technology · 베벨기어 창성 p.2|생성 운동과 원추 기하의 대응입니다. 실제 장비의 공구 설정값은 별도입니다.|https://www.geartechnology.com/ext/resources/issues/0315x/Bevel-Gear.pdf#page=2
+1.24.18|Gear Technology · 나선 베벨기어|페이스 밀링과 치면 마무리 공정에 해당합니다.|https://www.geartechnology.com/evaluation-of-a-low-noise-formate-spiral-bevel-gear-set
+2.7.5|KhAI · 키와 키홈 p.13|평행키의 토크 전달과 축 방향 상대운동 가능성을 구별합니다.|https://dspace.library.khai.edu/xmlui/bitstream/handle/123456789/7650/Cherniavskyi.pdf?isAllowed=y&sequence=1#page=13
+2.7.5|Smalley · 외측 멈춤링 설치 그림|축의 홈에 외측 링을 안착시키는 배치입니다. 설치 공구의 세부 작업은 생략합니다.|https://www.smalley.com/sites/default/files/pdf/2021_Circlip_Installation_External_Final.pdf#page=1
+2.11.0|KHK · 평기어 카탈로그 p.5|굽힘과 치면 내구 허용 토크를 구분하며 국부 접촉부의 피팅 사례를 보여 줍니다.|https://khkgears.net/pdf/2023/spur-gears.pdf#page=5
+2.11.0|Gear Technology · 기어 피로 파손|이뿌리 파단과 피팅의 위치만 참고합니다. 플라스틱 기어의 계수를 강재에 적용하지 않습니다.|https://www.geartechnology.com/durability-and-performance-rating-procedures-for-plastic-gears
+3.12.4|Purdue · 조합하중 p.9|축 단면의 서로 다른 두 점에서 굽힘·비틀림의 방향을 비교합니다.|https://web.ics.purdue.edu/~gonza226/ME323/Lecture-40.pdf#page=9
+4.3.3|UPC · 균열 선단 구속 p.52|시편 두께 중앙과 자유 표면에서 구속이 달라지는 이유입니다. 근사 소성역을 실측장으로 해석하지 않습니다.|https://upcommons.upc.edu/server/api/core/bitstreams/121b6dd7-abbb-4df3-93f0-4f4f31977dbc/content#page=52
+6.12.7|Cambridge DoITPoMS · 조미니 시험|시편 한쪽 끝의 수냉, 거리에 따른 경도와 조직의 관계입니다.|https://www.doitpoms.ac.uk/tlplib/jominy/printall.php
+6.12.7|METAL 2023 · 표 3|EN 42CrMo4 단부 급랭 시험의 거리별 HRC 중 여섯 지점을 골랐습니다. 시험편 치수와 냉각 이력은 별도 예시입니다.|https://www.confer.cz/metal/2023/download/4702-prediction-of-quenched-and-tempered-steel-hardness-using-carbon-equivalent-ce.pdf#page=6
+6.3.13|UPRM · Bragg 회절도 p.35|인접 결정면에서 회절한 빔의 경로차입니다.|https://www.uprm.edu/geology/wp-content/uploads/sites/111/2017/03/xrd.pdf#page=35
+6.3.13|분말 회절 입문 · p.2|선원과 시료, 검출기의 위치 및 입사 빔과 시료면 사이 각도입니다.|https://www.ocf.berkeley.edu/~mwg/lab/xdocs/pxrdintro.pdf#page=2
+7.19.6|New Mexico · 강체 충돌 p.4|편심 충격에 따른 각운동량과 반발 조건을 구별합니다.|https://www.unm.edu/~heinrich/Notes%20ME306/Lecture%2016.pdf#page=4
+7.19.6|Rose-Hulman · 충격선 그림|중심충돌과 편심충돌에서 질량중심과 충격선의 관계입니다.|https://www.rose-hulman.edu/ES204/PDFs/handout_impact.pdf#page=1
+9.7.3|Parker · 실린더 설계 p.6|한쪽 로드의 면적만큼 당기는 쪽의 유효 면적이 감소합니다. 마찰과 배압은 별도입니다.|https://www.parker.com/parkerimages/cylinder/miller/cat/App_Eng_3-02.pdf#page=6
+10.3.4|Iowa · 부유체 안정 실험|작은 경사에서 부심의 이동과 경심의 정의를 봅니다.|https://user.engineering.uiowa.edu/~cfd/pdfs/57-020/stability.pdf#page=1
+10.3.4|US Naval Academy · 횡경심 그림|횡경심 반경과 무게중심 기준 경심 높이를 구별합니다.|https://www.usna.edu/NAOE/_files/documents/Courses/EN400/02.03a_Ch3_HW_Solutions_update_30_May_2019.pdf#page=18
+10.4.2|Purdue · Flow Visualization|비정상 유동에서 같은 시각의 유선, 한 입자의 유적선과 연속 주입한 유맥선이 달라집니다.|https://engineering.purdue.edu/~wassgren/applet/java/flowvis/index.html
+12.13.3|Michigan Tech · 복사 차폐 p.14|무한 평행판 사이 한 장의 차폐판이 있을 때 두 간격의 복사 교환을 구별합니다.|https://pages.mtu.edu/~fmorriso/cm310/new07heat.pdf#page=14
+12.13.3|Georgia Tech · 열전달 문제 3|큰 확산 회색판과 진공 간격 가정입니다. 유한판 모서리의 우회 경로에는 적용하지 않습니다.|https://quals.me.gatech.edu/sites/default/files/images/ht_qual_2020_fall_written_exam_final.pdf#page=4
+13.6.1|Iowa · 구의 이상유동 p.36|구 표면의 속도 및 유선을 확인합니다. 박리 후류의 모형은 아닙니다.|https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/2024-12/Chapter%203%20%289.1%29_final_final_def.pdf#page=36
+13.6.1|MIT · 원기둥 이상유동 p.16|균일 유입과 원기둥 주위의 평면 유동입니다.|https://web.mit.edu/fluids-modules/www/potential_flows/Lectures/lec10/lecture10.pdf#page=16

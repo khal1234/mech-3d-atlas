@@ -1,0 +1,34 @@
+name: Public Atlas CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build standalone player and 97-scene 3D Atlas (includes node --check)
+        run: |
+          mkdir -p atlas-proof proof
+          python build.py
+          python integrate.py
+      - name: Run 9 offline physics, geometry, spatial, and slider regression suites
+        run: |
+          python verify_controls.py
+          python verify_forming.py
+          python verify_film.py
+          python verify_radiation.py
+          python verify_camera.py
+          python verify_cutting.py
+          python verify_lessons.py
+          python verify_spatial3d.py
+          python sliders.py

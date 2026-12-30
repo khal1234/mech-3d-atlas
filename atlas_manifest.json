@@ -1,0 +1,618 @@
+{
+  "html": "기계공학-3D-도감-통합판.html",
+  "html_sha256": "a02f68afd1da875f03bc2fed5eb18b60f4c34667b85d84992791631f4400fcbb",
+  "expected_items": [
+    "full3d-01",
+    "full3d-02",
+    "full3d-03",
+    "full3d-04",
+    "full3d-05",
+    "full3d-06",
+    "full3d-07",
+    "full3d-08",
+    "full3d-09",
+    "full3d-10",
+    "full3d-11",
+    "full3d-12",
+    "full3d-13",
+    "full3d-14",
+    "full3d-15",
+    "full3d-16",
+    "full3d-17",
+    "models-01",
+    "models-07",
+    "models-13",
+    "models-19",
+    "models-25",
+    "models-31",
+    "models-37",
+    "models-43",
+    "models-49",
+    "models-55",
+    "models-61",
+    "models-x1",
+    "models-x7",
+    "models-x13",
+    "models-x19",
+    "models-x25",
+    "models-x32",
+    "focus-01",
+    "focus-02",
+    "focus-03",
+    "focus-04",
+    "focus-05",
+    "focus-06",
+    "focus-07",
+    "focus-08",
+    "focus-09",
+    "focus-10",
+    "focus-11",
+    "focus-12",
+    "focus-13",
+    "focus-14",
+    "focus-15",
+    "focus-16",
+    "focus-17",
+    "focus-18",
+    "focus-19",
+    "focus-20",
+    "guides-1280",
+    "guides-768",
+    "guides-390",
+    "notes-1280",
+    "notes-768",
+    "notes-390",
+    "params-16",
+    "params-21",
+    "params-59",
+    "review-explore02-s1-tail",
+    "review-explore02-s2-die",
+    "review-explore02-s3-plug",
+    "review-explore02-s4-exit-plug",
+    "review-explore02-s4-exit-sink",
+    "review-explore02-compare-dual",
+    "review-tmd-datum-subscripts",
+    "review-extrude-1280-no-theory",
+    "review-explore26-retract",
+    "review-explore02-768",
+    "review-explore02-390",
+    "svg:header-logo",
+    "svg:hud-overlay"
+  ],
+  "items": [
+    {
+      "id": "full3d-01",
+      "png": "atlas-proof/full3d-01.png",
+      "png_sha256": "ff1bb7b34958b22dff37dde81923ee2c385bc784dadbbec0fbf2e7672d6f330f",
+      "observed": "단면 OFF 외관 시트 1(12모형): gating-riser 5종 사형 주형·압탕 개방, expendable-mold 2종, die-casting 냉·열간 가압실, centrifugal-casting 2종, mold-draft-core 양호 외관 모두 부유·관통 없이 조립 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-02",
+      "png": "atlas-proof/full3d-02.png",
+      "png_sha256": "e043505aa0ef0065a537ffc1aa178560e5e040278fd4aa8fe8cdb0c2fd4e8b87",
+      "observed": "단면 OFF 외관 시트 2(12모형): mold-draft-core 언더컷, flat-backup-rolling 2/4단, seamless-ring-rolling 천공·링압연, forging-flash-grain 2종, extrusion-drawing 직·간접, pm-sinter-am 2종, vacuum-ceramic 진공 챔버 외관 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-03",
+      "png": "atlas-proof/full3d-03.png",
+      "png_sha256": "279befb60f41c946402d71d389cdd706cb2f4a0f08dca1dc3b053ce09f6026a0",
+      "observed": "단면 OFF 외관 시트 3(12모형): vacuum-ceramic 셸, cluster-tandem-rolling 클러스터·탠덤, sheet-forming-fld-cupping 2종, shearing-bending 2종, plastics-blownfilm-blowmold 2종(형폐 병 및 필름 버블), machining-center 2종, EDM 외관 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-04",
+      "png": "atlas-proof/full3d-04.png",
+      "png_sha256": "f849b41e40195d84d364cc42a9696b07960a967b7073b1eba600fbb33de05bb4",
+      "observed": "단면 OFF 외관 시트 4(12모형): FSW 마찰교반용접, powder-press 단·양측, binder-jetting 바인더·SLS, orthogonal-oblique 절삭 2종, chip-bue 2종, tool-wear-coating 마멸·피복층, turning-threading 선반 외관 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-05",
+      "png": "atlas-proof/full3d-05.png",
+      "png_sha256": "892c5eb0ad6e6256cce5d760d86dc1b0d0f06706bf8ed02bfb3ac09b8fc232d3",
+      "observed": "단면 OFF 외관 시트 5(12모형): turning-threading 보링, drilling-reaming-tapping 2종, milling-up-down 2종, gear-hobbing-forming 호브·총형커터, grinding-centerless-honing 2종, power-screw 2종, bolt-preload 밀착 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-06",
+      "png": "atlas-proof/full3d-06.png",
+      "png_sha256": "33f89204a9e6418d53675ef710daab156fbf163393483ec575f021ea3a96d652",
+      "observed": "단면 OFF 외관 시트 6(12모형): bolt-preload 분리, eccentric-fastener-shear 2종, shaft-fatigue-keyway 2종, helical-spring-wahl 2종, rolling-bearing-contact 볼·테이퍼DB, involute-gear-mesh 2종, gear-3d 헬리컬 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-07",
+      "png": "atlas-proof/full3d-07.png",
+      "png_sha256": "1099f06496957946660583965c5cc1029fd3ece32272c1086c40572118a041e8",
+      "observed": "단면 OFF 외관 시트 7(12모형): 베벨·웜·유성기어·브레이크·원판 클러치(베어링 받침 안착 양호)·비틀림·I형보 모두 지지대 접지 정상(bevel/worm 우측 3·4·5는 의도된 기어 분력 삼축 FBD 표식).",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-08",
+      "png": "atlas-proof/full3d-08.png",
+      "png_sha256": "7a2e0085d92e1ea0c59ca17ee173c5a5135fcbb6cfe7f59cf5528bcddaa3ed4d",
+      "observed": "단면 OFF 외관 시트 8(12모형): ibeam-bending 비접합층, vessel-eccentric 압력용기·편심기둥, column-buckling-modes 2종, yield-surfaces-vonmises 2종, fracture-modes-fatigue 2종, fem-cst-q4 2종, crystal-cells 비교 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-09",
+      "png": "atlas-proof/full3d-09.png",
+      "png_sha256": "1e1f2c9355fdef893c5bcdd0ba2630d2f84934e5b2ed3488c34b3887364c93b3",
+      "observed": "단면 OFF 외관 시트 9(12모형): crystal-cells 밀러, dislocation-strengthening 활주·오로완, fe-c-ttt-martensite 평형·담금질, tensile-necking-composites 2종, instant-center 2종, gyroscope-coriolis 2종, sdof 외력 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-10",
+      "png": "atlas-proof/full3d-10.png",
+      "png_sha256": "35313bf06b65c8baf04b67a65ecafdae15ab2f5752bd7e1a58423585a292f6df",
+      "observed": "단면 OFF 외관 시트 10(12모형): sdof 기초가진, tuned-absorber-whirling TMD·위험속도, robot-dh-kinematics 2종, actuator-stepper-leadscrew 2종, venturi-egl-cavitation 2종, pipe-bl-separation 2종, wingtip 순항 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-11",
+      "png": "atlas-proof/full3d-11.png",
+      "png_sha256": "7c28a434712e92ee4a73dbdbc0d999eaa4c98b273e250fc6ad348451c75adc22",
+      "observed": "단면 OFF 외관 시트 11(12모형): wingtip 실속, supersonic-cd-nozzle 설계·충격파, fin-conduction-viewfactor 2종, thermo-cycles-3d 오토·브레이튼, explore-01 사출 2종, explore-02 인발 2종, explore-03 브로치 6날 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-12",
+      "png": "atlas-proof/full3d-12.png",
+      "png_sha256": "ccf88ed88f767f201d07b20c0162c1c322cc5a45f5d3380e9b9082a6be49aa85",
+      "observed": "단면 OFF 외관 시트 12(12모형): explore-03 브로치, 04 하이드로포밍, 05 피어싱, 06 단차축 감속기(모든 축·베어링 브래킷 바닥판 접지 양호), 07 전단중심, 08 소성비틀림, 09 L프레임 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-13",
+      "png": "atlas-proof/full3d-13.png",
+      "png_sha256": "91e0dfa270c652667d2ec15b90e7555cdea2b4487929ae2430e0fa3529af31a6",
+      "observed": "단면 OFF 외관 시트 13(12모형): explore-09 L프레임 Mz, explore-10 슈미트 2종, explore-11 나선운동 2종, explore-12 원통정재파 3종, explore-13 엔코더 2종, explore-14 회전유체 2종 외관 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-14",
+      "png": "atlas-proof/full3d-14.png",
+      "png_sha256": "406c2dab3a4afa60d44e02a7af7adb2271abd7e47786e86f6bbc437be55c2222",
+      "observed": "단면 OFF 외관 시트 14(12모형): explore-15 원심펌프 2종, explore-16 P-v-T 증기돔 2종, explore-17 구열전도 2종, explore-18 델타익와류 2종, explore-19 회전성형 2종, explore-20 웰드라인 2종 외관 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-15",
+      "png": "atlas-proof/full3d-15.png",
+      "png_sha256": "2f9e854e899ea62f3409b0312c11ed9d36bf676d98a47ae69a6e2f8d826836fa",
+      "observed": "단면 OFF 외관 시트 15(12모형): explore-21 래핑 2종, explore-22 단축압출기 2종, explore-23 FDM 적층 2종, explore-24 SLA 광경화 2종, explore-25 원뿔구름 2종, explore-26 멈춤링 고정·미끄럼 외관 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-16",
+      "png": "atlas-proof/full3d-16.png",
+      "png_sha256": "9efbd3d0670d3e801d5f0eba3a44b79bed967e53f6be74653d8b19abda4fda28",
+      "observed": "단면 OFF 외관 시트 16(12모형): explore-27 인벌류트 접촉 2종, explore-28 비틀림굽힘 2종, explore-30 조미니 냉각프레임·경도시험, explore-31 브래그 XRD 2종, explore-32 충돌 2종, explore-33 유압실린더 2종 외관 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "full3d-17",
+      "png": "atlas-proof/full3d-17.png",
+      "png_sha256": "cd35695f444f2397bf7fd10adadf0df4445f89cfe916a310ed85ff01ad0ae3e7",
+      "observed": "단면 OFF 외관 시트 17(8모형): explore-34 부력·메타센터 2종, explore-35 유선·유맥선 2종, explore-36 복사차폐판 2종, explore-37 원주·구 포텐셜유동 2종 외관 형상·지지·배지 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-01",
+      "png": "atlas-proof/models-01.png",
+      "png_sha256": "ace89ecd3ab72dbf4ad2571b11e45ff7fbd7d354da83440e587b1e1bc1d28629",
+      "observed": "비교·주석 시트 1(장면 1~6): 냉금 방열·압탕 급탕, 용탕 충전 수위·분해가스 배출, 형체력 900/550 kN, 원심 86/57 g, 수두 1.91 m, 구배 4.0°·언더컷 간섭 알약이 겹침 없이 최상위에 표시됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-07",
+      "png": "atlas-proof/models-07.png",
+      "png_sha256": "3c350b2d67011adb59504f942d71aed96b47a731b54f851de99d66a33d34d5dd",
+      "observed": "비교·주석 시트 2(장면 7~12, D2 해소): 중립점 N, 경사각 8° 천공, 직경비 1.24×·두께비 0.81, 하중비 0.59배, 단류선 절단, 직접·간접 압출(주황 5번 번호표=상단 DMZ 쐐기, 사역대 DMZ 적색 핀=하단 DMZ 쐐기로 완전 분리), IE 6.1 mm 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-13",
+      "png": "atlas-proof/models-13.png",
+      "png_sha256": "b7c3bbc174904af1fc57dc8ac26de129b0b4142c129d78df7faad3ccdd6c2aae",
+      "observed": "비교·주석 시트 3(장면 13~18): 간극 6.0%·복원 +0.0°, 목 반경 0.41, 높이 64%, BUR 2.4배·형폐 성형·축방향 연신(하단 분리 정상), 바인더 분말 도포, 칩 속도 Vc·날 경사 i=30° 주석 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-19",
+      "png": "atlas-proof/models-19.png",
+      "png_sha256": "8f0034b762adc7af2bab482c84ffade65761fb0f59b70c186ef253e088feddd9",
+      "observed": "비교·주석 시트 4(장면 19~24): 안정 전단면·구성인선, 여유면 VB=0.154 mm(하단 분리 정상)·TiC 피복층, 동기 이송 p=2.5·내경 확대 D₁→D₂, 6P 동기 태핑, 상·하향 밀링, 호빙 Z=14 주석 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-25",
+      "png": "atlas-proof/models-25.png",
+      "png_sha256": "aaeccab05c61bc6a4716d9c7bdd8030df5bc3e837a23ad242ebad5487110b74e",
+      "observed": "비교·주석 시트 5(장면 25~30): ATC 교환 피치·재생 채터, 센터리스·호닝, EDM·FSW, 동력나사 F=10 kN, 볼트 F_b=35.6/32.0 kN(첨자 정상), 편심전단 M=2.64 kN·m 국소 알약 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-31",
+      "png": "atlas-proof/models-31.png",
+      "png_sha256": "d77e54d97cefcbe6f362f391765d32c9f537ff56618f7efd339b567df42e497e",
+      "observed": "비교·주석 시트 6(장면 31~36, D1 해소): Goodman nf·Kf·τmax·Wn·Wr와 33번 깊은홈 볼 베어링 \"피치 지름 2rₘ\"(원시 밑줄 제거·아래첨자 m 정상 조판) 및 DB 스팬 91 mm·작용선 φ=20°/14.5°·변속비 i 주석 모두 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-37",
+      "png": "atlas-proof/models-37.png",
+      "png_sha256": "39f32fc2aed448da03a300c2aacefdcb739cd213c2a99eaee349fe35939605ae",
+      "observed": "비교·주석 시트 7(장면 37~42): 마찰 μN 배력·감력, 슬릿 측방향 어긋남·q=15.9 kN/m, 중립축 NA·q=70.3 kN/m, τnt·σn 응력, σz=26.0 MPa·전단면 압축, 유효길이 KL=0.5L·좌굴 개수 주석 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-43",
+      "png": "atlas-proof/models-43.png",
+      "png_sha256": "a116a3df608968f312d3635296a5d3b91495142fc95f6f4137c04077824d3138",
+      "observed": "비교·주석 시트 8(장면 43~48): 순수 전단 σ₂=-σ₁·단축 교점, 소성역 2.04 mm·da/dN=220 nm/회, Ku=F 처짐, √3a=4R·(111) 면 절편, 칼날전위 ⊥ 활주·석출물 고정선, 네킹 국부직경 d 주석 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-49",
+      "png": "atlas-proof/models-49.png",
+      "png_sha256": "d769f835ca9e1c4bd6a0ca292fca99f4c3752396bdba9978f5bd92b742822c3a",
+      "observed": "비교·주석 시트 9(장면 49~54): BCC·BCT, 정점 2v·v_B=0.40 rω(첨자 정상), 토크 M=r×mg, TR=0.38, |X₁/X_st|=0.106(첨자 정상), 상완 L₁·전완 L₂ 알약 모두 국소 배치 및 겹침 없음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-55",
+      "png": "atlas-proof/models-55.png",
+      "png_sha256": "395b099cf69e2a64539be5d56051b6974787bd71630948a57437aec5996bfe83",
+      "observed": "비교·주석 시트 10(장면 55~60): 입력 펄스 5회·리드 p=8 mm, 벤투리 회복 8.06/6.15 m, umax 2.00u·θs 121°, 공유축 BWR 39%·터빈 wt 630, Cu η 86%·판폭 W, 유도항력 CDi 0.028/0.047 주석 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-61",
+      "png": "atlas-proof/models-61.png",
+      "png_sha256": "9f9327145ec77abda6645c4de7248e8a02dfc964c3237c72da16b8dde41191be",
+      "observed": "비교·주석 시트 11(장면 61): 초음속 수축-확산 노즐 설계 유동 및 수직충격파 비교, 초음속 팽창 가속 벡터와 Ae/A* 1.69 치수선이 겹침 없이 최상위에 표시되고 충격파 평면 형상이 명확함.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-x1",
+      "png": "atlas-proof/models-x1.png",
+      "png_sha256": "18901ba69272ffa1c37aee058bd468abdba5e9ffedba87d5104de595cdff4e63",
+      "observed": "확장 비교·주석 시트 1(explore-01~06): 원판 외경 36 mm·게이트 동결, 벽 두께 t=2.00/3.50 mm·내경 11.0/8.0 mm, 날당 상승 0.40/0.80 mm, 모서리 1.11/0.71 mm, 피어싱 타격, 반력 A·B 국소 알약 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-x7",
+      "png": "atlas-proof/models-x7.png",
+      "png_sha256": "02d34659563480236f869e4475235e9d935b869ae2a4292f522b60652f6171de",
+      "observed": "확장 비교·주석 시트 2(explore-07~12): 전단중심 Δz=-0.97/0.97 mm, 표면 τ/k=-0.31/1.00, 분담률 15%·휨모멘트 -45, 슈미트 |m|=0.472/0.352, 속도 |v|=2.35, 마디(θ=0) 기준선 주석 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-x13",
+      "png": "atlas-proof/models-x13.png",
+      "png_sha256": "6131d72bfb1e687bf8ecf7426fa1766769697e5e094b65eb4fabb60c07f2662c",
+      "observed": "확장 비교·주석 시트 3(explore-13~18): 센서 간격 7.5°, +h=+26.1 cm·-h=-26.1 cm(최상위 알약으로 화살표 관통 없음), Vθ=-0.12 m/s, 건도 63%·등온/등압, 중심 95/34 °C, 붕괴 0.87/0.48 c 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-x19",
+      "png": "atlas-proof/models-x19.png",
+      "png_sha256": "44692900e4c91f2fbe554187596357dcc6e31f3c0ba4bb0144b87c634acdd9a9",
+      "observed": "확장 비교·주석 시트 4(explore-19~24): 금형 지름 2R, 고압 접합 합류·재결합 구간, 회전 5.3회 접촉, 출구 깊이비 1.94/1.00(브래킷 위 불투명 알약 정상), 넓은 폭 18 mm, 층두께 0.10/0.05 mm 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-x25",
+      "png": "atlas-proof/models-x25.png",
+      "png_sha256": "f237651824b7fe63e4e8e40ed4640a841fa203b5e28c4b36acb36a7baf936a66",
+      "observed": "확장 비교·주석 시트 5(explore-25~31): 공통 모선(무미끄럼)·점진 접촉 이동, 멈춤링 안착 홈·비어있음, 팔길이 2.2 mm·피치점, σ=10.0 MPa·중간 토크 240 mm, Fo=0.09·HRC 52, 경로차 Δ=0.245/0.197 nm 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "models-x32",
+      "png": "atlas-proof/models-x32.png",
+      "png_sha256": "4cd05eda30b55f6f31e8f8a1bc836f20fbc36367d73c35e3997f3b55277b5b07",
+      "observed": "확장 비교·주석 시트 6(explore-32~37): 병진 v=0.81/0.91 m/s, 속력 51/66 mm/s·행정 100 mm, 모멘트팔 0.050/0.043 m, 자취 간격 0.55/0.00 m, 저항 5041.39·Tm=556 K, 최고 2.00/1.50 m/s 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-01",
+      "png": "atlas-proof/focus-01.png",
+      "png_sha256": "c3c5cc1fd6467b2757f7332aa5bc33b1a1baa41e09bbadbf20a8441d159be78a",
+      "observed": "요점 확대 시트 1(1/1~4/1): 압탕 급탕·냉금 방열·수축공 위험, 탈왁스 배출·주형 기준면, 냉·열간 다이캐스팅 사출압 및 투영폭 100 mm, 수평 원심주조 86 g 벽두께 알약이 선명하고 겹침 없음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-02",
+      "png": "atlas-proof/focus-02.png",
+      "png_sha256": "1ce1f6c3eed88f2b89b84cc73c3f66c0e3a304e01bdf010884fa84fbd40170be",
+      "observed": "요점 확대 시트 2(4/2~9/1): 수직 원심주조 회전축, 진공주조 수두 1.91 m, 세라믹 셸 높이, 구배 4.0° 인출·언더컷 간섭, 압연 중립점 N, 경사 천공, 링압연, 클러스터 압하 45% 확대 주석 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-03",
+      "png": "atlas-proof/focus-03.png",
+      "png_sha256": "2430b73b98313ac30fb373cd26367485d6a188f1a7da5a884d59fb9de2bed277",
+      "observed": "요점 확대 시트 3(9/2~14/1): 탠덤 속도비 2.22×, 단조 플래시 틈 0.14·단류선 절단, 직·간접 압출 사역대 DMZ·다이 출구 기준, 딥드로잉 깊이 73%·IE 7.3 mm, 스프링백 +2.2°, 소결 목 0.49 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-04",
+      "png": "atlas-proof/focus-04.png",
+      "png_sha256": "2830109c760567052e8d4c52e26eb026262f23d2f682c574e3f6320f569cf36e",
+      "observed": "요점 확대 시트 4(14/2~19/1): 소결·분말압축 높이 64%, 블로운필름 BUR 2.4배, 16/2 블로우몰드(반려 해소: 축방향 연신과 형폐 성형 치수선 분리·핀 폴백 0건), 바인더 적층, 칩 속도 Vc 확대 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-05",
+      "png": "atlas-proof/focus-05.png",
+      "png_sha256": "0d63203bf36c381b8041981c5c4bf5cacaa4638479a96541dc2df51b8eac386c",
+      "observed": "요점 확대 시트 5(19/2~24/1): BUE 탈락 흔적, 20/1 공구마멸(반려 해소: 여유면 VB=0.217이 상단 마멸선 위·γ=7°와 점선 기준선 완전 분리), 보링 D₁→D₂, 동기 태핑, 상·하향 밀링, 호빙 Z=14 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-06",
+      "png": "atlas-proof/focus-06.png",
+      "png_sha256": "618033a893346c8354d3ef9900b5432e34e0827ef2a02a88a5d8b9f1922d3eb5",
+      "observed": "요점 확대 시트 6(24/2~29/1): 총형커터 분할 핀 잠금, ATC 교환 피치·재생 채터 깊이 5.5 mm, 센터리스·호닝 교차각 90°, EDM 방전 간극·FSW HAZ, 동력나사 자립·역구동 효율, 볼트 밀착 유지 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-07",
+      "png": "atlas-proof/focus-07.png",
+      "png_sha256": "91c8fbd2976bf4c9753161a390d3fbee63d66144ae68bd48faf2a59488a91b45",
+      "observed": "요점 확대 시트 7(29/2~34/1, D1 해소): 볼트·편심전단·필렛 r/d=0.03·스프링 τmax·33/1 깊은홈 볼 베어링 \"피치 지름 2rₘ\"(아래첨자 m 정상)·DB 스팬 91 mm·작용선 φ=20° 주석 모두 선명하고 겹침 없음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-08",
+      "png": "atlas-proof/focus-08.png",
+      "png_sha256": "9cbc2a6715b7a82429e73781aeec17fc3d0c206d2f7f57dd536da481acc1fa13",
+      "observed": "요점 확대 시트 8(34/2~38/1): 인벌류트 φ=14.5°, 유성기어 Willis 공전 반경·변속비, 기어 3분력 Wa·스러스트 지지 필요, 브레이크 배력·감력·디스크 클러치 T마찰 76.8 N·m, 사각축 뒤틀림 주석 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-09",
+      "png": "atlas-proof/focus-09.png",
+      "png_sha256": "ac30a406efe9cbdbd175b6d4122b845f3a32058c14d29adea6913012aad780fe",
+      "observed": "요점 확대 시트 9(38/2~43/1): 슬릿 어긋남 q=15.9 kN/m, I형보 중립축·비접합 τ=0 단절, 모어 절단면 σn·τnt, 박벽 압력용기 σθ=52.0 MPa·편심 중립축, 오일러 좌굴 KL=0.5L, 항복곡면 단면 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-10",
+      "png": "atlas-proof/focus-10.png",
+      "png_sha256": "389a4e63d5e8706cbf91b710b4a968ff479a4ede0022b5db0403557523d50224",
+      "observed": "요점 확대 시트 10(43/2~48/1): σ₃=0 평면응력 단면 vM=0.87·Tr=1.00, CT 소성역 2.04 mm·Paris da/dN, FEM CST 38.2% 대 Q4 69.7%, BCC/FCC/HCP·밀러 (111), 전위·석출물, 네킹 직경 d 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-11",
+      "png": "atlas-proof/focus-11.png",
+      "png_sha256": "d39dc3aef92ebd3798b4a8b865ef063d54aedd68a9d12ad89134960446973aa5",
+      "observed": "요점 확대 시트 11(48/2~53/1): 복합재 측변형 26배, 펄라이트 727.0 °C·마르텐사이트 206.2 °C, 순간중심 정점 2v=2ωR·로드 r/ℓ=0.30, 자이로 토크 M=r×mg, SDOF 외력·기초가진, TMD 비 6.65 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-12",
+      "png": "atlas-proof/focus-12.png",
+      "png_sha256": "642e77530d466c1aa891801d8655e40f4b3e15520ec9fc3d96f4942ac1b280a9",
+      "observed": "요점 확대 시트 12(53/2~58/1): 회전축 위험속도 베어링 간격 L, 로봇 DH |det J|=0.15·특이점 근접, 스테퍼 펄스 5회·리드스크루 v=Np/60, 벤투리 V₂ 8.9/13.5 m/s, 경계층 umax 2.00u·θs 121°, 오토 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-13",
+      "png": "atlas-proof/focus-13.png",
+      "png_sha256": "597cd0729d2b9e67bb47fa48265299e33baf79786d1bcc5e6eb0a6e9b9f3c7b0",
+      "observed": "요점 확대 시트 13(58/2~x2/1): 브레이튼 터빈 wt 630·BWR 39%, 방열 핀 Cu η 86%·복사 판폭 W, 익단 와류 CDi 0.028/0.047, CD노즐 Ae/A* 1.69, 사출 원판 외경 36 mm, 관재 인발 t=2.00 mm 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-14",
+      "png": "atlas-proof/focus-14.png",
+      "png_sha256": "26d97b4c9fd7abf22c052d89a7a23f6c0b6bbaf87e18a236efbaa303bf65d164",
+      "observed": "요점 확대 시트 14(x2/2~x7/1): 인발 싱킹 t=3.50 mm, 브로치 날당 상승 0.40/0.80 mm, 하이드로포밍 정면 두께 1.24/0.85 mm, 피어싱 타격 내경 8 mm, 단차축 반력 A·B, 전단중심 Δz=-0.97 mm 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-15",
+      "png": "atlas-proof/focus-15.png",
+      "png_sha256": "e136348c1958f4dc3b25d1ec5a336d9df38ca8c0290c20361da56facfa633eba",
+      "observed": "요점 확대 시트 15(x7/2~x12/1): 전단중심 Δz=0.97 mm, 소성 비틀림 잔류응력 τ/k=-0.31/1.00, L프레임 T=12.6 N·m, 슈미트 |m|=0.472/0.352, 나선 속도 |v|=2.35, 정재파 좌·우단 위상 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-16",
+      "png": "atlas-proof/focus-16.png",
+      "png_sha256": "f7503a9068f10a8d689a2c37b9ae8445171bee5a418a43b429b1d9f59dcc0d95",
+      "observed": "요점 확대 시트 16(x12/2~x16/2): 정재파 마디(θ=0)·자유단 θ=30°, 엔코더 센서 간격 7.5°, 회전유체 +h=+26.1/-26.1 cm, 원심펌프 추적 궤적, 증기돔 건도 63%·등온/등압 단면 알약 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-17",
+      "png": "atlas-proof/focus-17.png",
+      "png_sha256": "ca61d2fab0a3fe94d792f22393ca00ee81f98d98c93be782d1a624b9794471c1",
+      "observed": "요점 확대 시트 17(x17/1~x21/2): 구 열전도 ΔT=202.3/0.0 °C, 델타익 와류핵 x/c=0.70·붕괴 0.87/0.48 c, 회전성형 안쪽 보조 회전축, 웰드라인 고압 접합 합류, 래핑 원주 반각 35°/60° 주석 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-18",
+      "png": "atlas-proof/focus-18.png",
+      "png_sha256": "606ed2a087131caf75917395a6c1ff3c46560dba7c468d867b4e9d9baf9fda95",
+      "observed": "요점 확대 시트 18(x22/1~x26/2): x22/1·2 단축압출기(반려 해소: 출구 깊이비 1.94/1.00 불투명 알약이 I 브래킷 및 치수 틱 위에 선명 표시), FDM 노즐 8/12층, SLA 층두께, 원뿔 공통모선, 멈춤링 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-19",
+      "png": "atlas-proof/focus-19.png",
+      "png_sha256": "40789f67d3b31c7842a424bb7ff3688aa0ab7b753684e9958a5145b0c25dd3ad",
+      "observed": "요점 확대 시트 19(x27/1~x32/2): 기어 팔길이 2.1 mm·피치점, 단차축 σ=10.0 MPa·중간 토크 240 mm, 조미니 냉각프레임·거리 x=10 mm, 브래그 경로차 Δ=0.197 nm, 충돌 충격량 J=1.84/2.17 N·s 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "focus-20",
+      "png": "atlas-proof/focus-20.png",
+      "png_sha256": "d989c0856549b44dadfff806882d66f4074ae1d885075a364f7b6aab2609c3a1",
+      "observed": "요점 확대 시트 20(x33/1~x37/2): 유압실린더 속력 51/66 mm/s·행정 100 mm, 부력 B↑·중력 G↓, 유선·자취 간격 0.68/0.00 m, 복사 차폐판 ε=0.15 차단·통과, 원주·구 최고 유속 2.00/1.50 m/s 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "guides-1280",
+      "png": "atlas-proof/guides-1280.png",
+      "png_sha256": "d2c9bad322c4e671e3e072e2e8e9f18e8cab963fb23e83f0d061aedc6c6b2de7",
+      "observed": "따라보기 6장 카드(1280px): 직접 압출·필름 성형·공구 마멸·나사 가공·밀링 비교·기어 호빙 확대 시연 화면의 지시선, 배지, 재생 바, 단계 버튼(01~04) 및 수식 조판 모두 선명하고 겹침 없음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "guides-768",
+      "png": "atlas-proof/guides-768.png",
+      "png_sha256": "b4a2e7d770590d752995a54d5fcc3ec82cdbe7cf680dfae740a4d0aa54a9ac94",
+      "observed": "따라보기 6장 카드(768px 태블릿): 2열 반응형 배치에서 모든 3D 뷰포트, 지시선 라벨(노란 띠·같은 재료·VB·도피홈·절삭날·절삭점), 버튼 및 타임스탬프 링크가 가로 넘침·잘림 없이 깔끔하게 배치됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "guides-390",
+      "png": "atlas-proof/guides-390.png",
+      "png_sha256": "6795c97352b0dbc3e738c064123956c013427adfbbf33b8b130193e9351f85ef",
+      "observed": "따라보기 6장 카드(390px 모바일): 좁은 폭 3열/단일 적층에서 모든 3D 화면, 안내 캡션, 단계 버튼, 재생 슬라이더가 잘리거나 겹치지 않고 정상적으로 렌더링됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "notes-1280",
+      "png": "atlas-proof/notes-1280.png",
+      "png_sha256": "96b75313a541120b284e032f1817c489fdc4faeb2ce3ff429429efa9ad5270f3",
+      "observed": "영상 확인 목록(1280px): 실물 3건·가상 2건 타임스탬프 행이 정갈하게 표시되며 금지된 관련 이론과 그림 덤프 블록이 전혀 없고 여백과 글자 가독성이 우수함.",
+      "verdict": "pass"
+    },
+    {
+      "id": "notes-768",
+      "png": "atlas-proof/notes-768.png",
+      "png_sha256": "6eb9dc8752ae67279713ed8ff5acea3bc6a3ec3b0775c5d562a1b49849fa5d23",
+      "observed": "영상 확인 목록(768px 태블릿): 5건의 실물·가상 검증 항목이 2줄 내외로 자연스럽게 줄바꿈되고 배지·시간 링크 간격이 겹침 없이 정돈됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "notes-390",
+      "png": "atlas-proof/notes-390.png",
+      "png_sha256": "d6f02c7fa2bced67cb01d5d9540af8f7e72372519a80b0d6e77c18b2cce34643",
+      "observed": "영상 확인 목록(390px 모바일): 좁은 화면에서도 타임스탬프 링크와 한글 본문이 가로 넘침이나 글자 잘림 없이 읽기 좋게 정렬됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "params-16",
+      "png": "atlas-proof/params-16.png",
+      "png_sha256": "be8ad1cd358b356c509655e9679831c54d13c640e8f5d4c11feef039f11bddc2",
+      "observed": "블로운 필름 BUR 조건 비교 시트(BUR 1.5배 대 3.5배 × 3단계): 버블 직경 팽창과 고화선(Frost) 기준선, 치수선 알약이 6타일 모두 선명하고 겹침·잘림 없이 일관되게 표시됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "params-21",
+      "png": "atlas-proof/params-21.png",
+      "png_sha256": "c96818bdc2f06de36ab5fd35ce8fe5a6a992440176b9ccf59e3e9945546b0633",
+      "observed": "나사 가공 피치 조건 비교 시트(p=1.5 대 p=4.0 × 3단계): 동기 이송 화살표, 패스 치수선, 도피홈 안전 간격, 반경 후퇴·복귀 표시가 6타일 모두 겹침 없이 선명하게 렌더링됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "params-59",
+      "png": "atlas-proof/params-59.png",
+      "png_sha256": "142c4bea354c5f342ef7be0aacf65b73081267c60a1480d4814f76b0a2e979f2",
+      "observed": "복사 형태계수 판 간격 비교 시트(H/W 0.90 × 4단계): 방출 복사선, 판 2 상단 경계, 가장자리 이탈선, 판폭 W, F₁₂ 0.229 아래첨자가 4타일 모두 선명하고 잘림 없음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-s1-tail",
+      "png": "atlas-proof/review-explore02-s1-tail.png",
+      "png_sha256": "1f00f88e3fab251a4385b6a509d36c3d2e1ff1197f59db6ff978ede399af262c",
+      "observed": "관재 인발 1/4단계 전체 화면: 원소재 외경 20/내경 14 mm CAD 치수선과 캐리지 견인 v₂ = 11.8 mm/s 벡터 화살표가 번호표와 분리되고 A₀→A_f·v₁·v₂ 첨자가 정상 조판됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-s2-die",
+      "png": "atlas-proof/review-explore02-s2-die.png",
+      "png_sha256": "4643195405d9e4b70e8fd0cd2a2a645357e18e916572af2bee6faa7407a1a73d",
+      "observed": "관재 인발 2/4단계 다이 입구 축경: 입구 외경 20 mm와 출구 외경 15 mm 수직 치수선과 보조선이 상단 도킹 설명 바 아래에서 번호표 간섭 없이 선명하게 대조됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-s3-plug",
+      "png": "atlas-proof/review-explore02-s3-plug.png",
+      "png_sha256": "315ff6b479473c9fc126d7d19a4104c91b8ef748c8aefe55bbc0ad9be6be5322",
+      "observed": "관재 인발 3/4단계 내경·두께 결정: 고정 플러그 위치에서 내경 11.0 mm 수직 치수선과 벽 두께 t = 2.00 mm 치수선이 1~5번 번호표와 겹침 없이 정확하게 표시됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-s4-exit-plug",
+      "png": "atlas-proof/review-explore02-s4-exit-plug.png",
+      "png_sha256": "c76823d8dfc8f18a094ef71e2373fc481fc05b0088183cc7b307153c98fe1e8a",
+      "observed": "관재 인발 4/4단계 고정 플러그 출구 신장: 전진한 인발 캐리지 옆 v₂ = 11.77 mm/s 태그와 출구 띠 L = 3.06 mm 치수선이 깔끔하게 분리되고 단면·하단 수치 첨자 모두 정상.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-s4-exit-sink",
+      "png": "atlas-proof/review-explore02-s4-exit-sink.png",
+      "png_sha256": "adf8cfc2f1515547737bb7e4b2dfb66e9bb48361fa0d3657773f72a192ce5ba1",
+      "observed": "관재 인발 4/4단계 플러그 없는 인발: 심봉 없이 두꺼워진 출구 벽(3.50 mm)과 더 짧게 전진한 캐리지, 출구 띠 L = 1.98 mm 치수선 및 v₂ = 7.60 mm/s 태그가 선명하게 대조됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-compare-dual",
+      "png": "atlas-proof/review-explore02-compare-dual.png",
+      "png_sha256": "adee873fdfc7d1dabf907ad23f30c3c62a746b368d6bb346892197a732a3a6b1",
+      "observed": "관재 인발 나란히 비교 화면: A·고정 플러그(L=3.06 mm, v₂=11.77 mm/s)와 B·플러그 없는 인발(L=1.98 mm, v₂=7.60 mm/s) 대칭 배치 양호. 경미 참고: 좌측 패널 v₂ 주황색 화살표 끝이 중앙 분할선 근처까지 닿음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-tmd-datum-subscripts",
+      "png": "atlas-proof/review-tmd-datum-subscripts.png",
+      "png_sha256": "21d9edb7fa96cfa1679940bdae0f76a26d2ef17974d7982f907ab7a7f74ad3fb",
+      "observed": "2자유도 동흡진기(1280px): 주·보조 질량 기준선, 흡진기 비 6.65, |X₁/X_st|=0.106·m_a·k_a·ω/ω_n 아래첨자, FRF 로그 선도 모두 겹침·원시 밑줄 없이 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-extrude-1280-no-theory",
+      "png": "atlas-proof/review-extrude-1280-no-theory.png",
+      "png_sha256": "507b43493cd7dc53b7515d15055d087f509d144f50371dcdb07ad57671272083",
+      "observed": "직접·간접 압출(1280px, cutaway=true, p=0.55, D2 해소): 1~5번 번호표 좌상단 뭉침 없이 각 부품 안착, 주황 5번(상단 DMZ 쐐기)과 사역대 DMZ 적색 동심원 핀(하단 DMZ 쐐기)이 겹침 없이 완전 분리됨. 관련 이론 덤프 없음.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore26-retract",
+      "png": "atlas-proof/review-explore26-retract.png",
+      "png_sha256": "3cf268b4b59776c9c78e62646d909d4fb94e948cdf0ad484b486437539fb9c48",
+      "observed": "축 방향 고정 멈춤링(4/4단계): 상단 장착 램이 위로 후퇴해 간섭이 없고 \"실제 이동 0.8 mm\" 알약이 녹색 핀 헤일로(◎) 위에 여백을 두고 분리됨. 요구 3.4 mm와 1~4번 번호표 선명.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-768",
+      "png": "atlas-proof/review-explore02-768.png",
+      "png_sha256": "16e5291fe07d8e1a28e8e0df05f478d2e97c3c3d47924bd91db51f71b1c69ee6",
+      "observed": "관재 인발 768px 태블릿 화면: 상단 도킹 설명 바 아래 3D 뷰포트에서 출구 띠 L = 3.06 mm 치수선과 v₂ = 11.77 mm/s 태그가 가로 넘침·겹침 없이 깔끔하게 배치됨.",
+      "verdict": "pass"
+    },
+    {
+      "id": "review-explore02-390",
+      "png": "atlas-proof/review-explore02-390.png",
+      "png_sha256": "1cb2beaba7a5b2dc05d483e83a350675a956419d6b1e371fc3c31b98f606191a",
+      "observed": "관재 인발 390px 모바일 화면: L=3.06 mm, v₂=11.77 mm/s, 1~5번 번호표 및 하단 첨자 판독 가능. 경미 참고: v₂ 우측 화살표 끝이 390px 우측 경계에서 미세하게 잘리고 5번 번호표가 주황 헤일로 외곽에 인접함.",
+      "verdict": "pass"
+    },
+    {
+      "id": "svg:header-logo",
+      "scope": "svg",
+      "png": "atlas-proof/svg-header-logo.png",
+      "png_sha256": "76832df66f29aec4de9ab3aa91ca7c57e208e9b19fd25b55d7b2e7c35f856485",
+      "observed": "상단 헤더 브랜드 로고 SVG 2배 DPR 크롭(640×192): 청록 등각 정육면체와 주황색 절개 모서리가 깨짐·잘림 없이 선명하며 한글 타이틀 \"기계공학 3D 원리 도감 | 기계공작법\"과 정렬 정확.",
+      "verdict": "pass"
+    },
+    {
+      "id": "svg:hud-overlay",
+      "scope": "svg",
+      "png": "atlas-proof/svg-hud-overlay.png",
+      "png_sha256": "c3dedb1c23cd6b16e0b0db284d4bf71b7888dbc2dce9b3dd192b6ec331486a56",
+      "observed": "3D 뷰포트 #hud-svg 오버레이 2배 DPR 단독 크롭(1542×998, 직접 압출 cutaway=true, p=0.55, D2 해소): 1~5번 번호표·직접 램 추진·압출비 4.0배 치수선 선명하며 주황 5번과 사역대 DMZ 적색 핀(◎)이 상·하 DMZ 쐐기로 완전 분리됨.",
+      "verdict": "pass"
+    }
+  ]
+}

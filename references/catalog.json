@@ -1,0 +1,2498 @@
+{
+  "hashes": {
+    "core/cad3d.js": "4173429123bcbb9ef2b8eba95ba54a92fbb06fac37d9c14476f0143ca837430e",
+    "core/diagram2d.js": "567dd72ad29b7610ecd5d99fc832abc643d52d832778bb129a0aea784c7a54c0",
+    "scenes/p1b_mfg_advanced.js": "6c0ff811523781541fd701de25044e3457c55be0fa98b409469687bdd665b309",
+    "scenes/p1c_powder.js": "26f01ad3f63201d43021e66d606bacac33da9a0f8296bd314da88c0da0b5455d",
+    "scenes/p1_mfg_cutting.js": "9d2ff439bd8f45d922a5adc876499a1ca256e8ffff24e14d4ef522336c6e644c",
+    "scenes/p1_mfg_forming.js": "e0a671bdaf6bbdf5c7456c9e01445f46fdb5d2b098d612e3dce746e670396ed5",
+    "scenes/p2_machine_elements.js": "475309176ed82c7f867c80ddd41e8f28caf8b3f1717231672ae4d725073f5056",
+    "scenes/p3_solids_fem.js": "53d1c171ae988778f5296901059aec5d271fa550e2189431ccbcf62350600f1f",
+    "scenes/p4_5_mat_dyn_vib.js": "88c07e9518c879ff794b8a1a3533565ec2f16d6aa45df1eee4084d58356fa2e4",
+    "scenes/p6_thermo_fluids.js": "72407aa19313d641d6941c92388076002fb7c1494039afd325ab24adf381db04"
+  },
+  "items": {
+    "1": {
+      "id": "gating-riser",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "10장 · 주조 기초 통합",
+      "title": "사형 주조 전 과정: 탕구계·압탕 응고·3대 주조 결함",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 185,
+      "question": "압탕에 쇳물이 남아 있는데도 주물 한가운데 수축공이 생기는 이유는?",
+      "variants": [
+        {
+          "id": "riser-chill",
+          "label": "압탕과 냉금",
+          "refs": [
+            [
+              "SFSA · Feeding & Risering Guidelines",
+              "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/redbook.pdf"
+            ],
+            [
+              "Chvorinov 법칙",
+              "https://www.foundrylexicon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/"
+            ]
+          ]
+        },
+        {
+          "id": "no-chill",
+          "label": "냉금 없음",
+          "refs": [
+            [
+              "SFSA · Feeding & Risering Guidelines",
+              "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/redbook.pdf"
+            ],
+            [
+              "Chvorinov 법칙",
+              "https://www.foundrylexicon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/"
+            ]
+          ]
+        },
+        {
+          "id": "early-neck",
+          "label": "목 조기 응고 (모듈비 0.78)",
+          "refs": [
+            [
+              "SFSA · Feeding & Risering Guidelines",
+              "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/redbook.pdf"
+            ],
+            [
+              "Chvorinov 법칙",
+              "https://www.foundrylexicon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/"
+            ]
+          ]
+        },
+        {
+          "id": "no-riser",
+          "label": "압탕 없음",
+          "refs": [
+            [
+              "SFSA · Feeding & Risering Guidelines",
+              "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/redbook.pdf"
+            ],
+            [
+              "Chvorinov 법칙",
+              "https://www.foundrylexicon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/"
+            ]
+          ]
+        },
+        {
+          "id": "hot-tear-pore",
+          "label": "구속과 난류",
+          "refs": [
+            [
+              "SFSA · Feeding & Risering Guidelines",
+              "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/redbook.pdf"
+            ],
+            [
+              "Chvorinov 법칙",
+              "https://www.foundrylexicon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/"
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "expendable-mold",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "11장 · 주조 공정",
+      "title": "인베스트먼트와 로스트 폼 주조",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 734,
+      "question": "쇳물이 위에서 내려올 때, 모형은 이미 없어졌을까요?",
+      "variants": [
+        {
+          "id": "investment",
+          "label": "인베스트먼트",
+          "refs": [
+            [
+              "Investment Casting Institute",
+              "https://www.investmentcasting.org/uploads/8/1/9/8/81988734/icwhitepaper.pdf"
+            ],
+            [
+              "Foseco · Lost foam",
+              "https://www.foseco.com/en/casting-processes/lost-foam-casting"
+            ]
+          ]
+        },
+        {
+          "id": "lost-foam",
+          "label": "로스트 폼",
+          "refs": [
+            [
+              "Investment Casting Institute",
+              "https://www.investmentcasting.org/uploads/8/1/9/8/81988734/icwhitepaper.pdf"
+            ],
+            [
+              "Foseco · Lost foam",
+              "https://www.foseco.com/en/casting-processes/lost-foam-casting"
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "die-casting",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "11장 · 주조 공정",
+      "title": "냉가압실식 vs 열가압실식 다이캐스팅과 형체력",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 875,
+      "question": "금형이 열렸는데 주물이 왜 코어에 남고, 어떤 힘이 주물을 떼어 낼까요?",
+      "variants": [
+        {
+          "id": "cold",
+          "label": "냉가압실식 (외부 레이들·Al)",
+          "refs": [
+            [
+              "NADCA · Product Design for Die Casting, 4장 그림 4.3–4.4",
+              "https://cwmdiecast.com/wp-content/uploads/2020/06/Die-Casting-Prod-Design-NADCA-min.pdf#page=96"
+            ]
+          ]
+        },
+        {
+          "id": "hot",
+          "label": "열가압실식 (보온로 구즈넥·Zn/Sn)",
+          "refs": [
+            [
+              "NADCA · Product Design for Die Casting, 4장 그림 4.3–4.4",
+              "https://cwmdiecast.com/wp-content/uploads/2020/06/Die-Casting-Prod-Design-NADCA-min.pdf#page=96"
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "centrifugal-casting",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "11장 · 주조 공정",
+      "title": "진원심주조 중공관 vs 반원심주조",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 1147,
+      "question": "코어 없이도 매끈한 중공관이 만들어지고 가벼운 개재물이 내면에 모이는 이유는 무엇인가요?",
+      "variants": [
+        {
+          "id": "true",
+          "label": "진원심주조(중공관·내면 개재물)",
+          "refs": [
+            [
+              "Centrifugal casting (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Centrifugal_casting"
+            ]
+          ]
+        },
+        {
+          "id": "semi",
+          "label": "반원심주조(바퀴·중심 탕구)",
+          "refs": [
+            [
+              "Centrifugal casting (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Centrifugal_casting"
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "vacuum-ceramic-casting",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "11장 · 특수 정밀 주조",
+      "title": "감압 흡상과 세라믹형 상부 주입",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 48,
+      "question": "쇳물을 아래에서 끌어올릴 때와 위에서 부을 때 어느 길을 먼저 지날까요?",
+      "variants": [
+        {
+          "id": "vacuum",
+          "label": "감압 흡상 진공주조 (반중력 스토크)",
+          "refs": [
+            [
+              "Hitchiner · Countergravity casting",
+              "https://www.hitchiner.com/countergravity-casting-services"
+            ]
+          ]
+        },
+        {
+          "id": "ceramic-shell",
+          "label": "세라믹형 상부 주입",
+          "refs": [
+            [
+              "Hitchiner · Countergravity casting",
+              "https://www.hitchiner.com/countergravity-casting-services"
+            ]
+          ]
+        }
+      ]
+    },
+    "6": {
+      "id": "mold-draft-core",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "12장 · 주조 설계",
+      "title": "주형 분할면·구배(Draft)와 중자(Core)·언더컷",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 1311,
+      "question": "구배각 0°나 부적절한 분할면에서 모형을 빼면 주형 벽과 중자에 어떤 일이 생기나요?",
+      "variants": [
+        {
+          "id": "good",
+          "label": "구배 조절 + 코어 프린트 지지",
+          "refs": [
+            [
+              "Draft (engineering)",
+              "https://en.wikipedia.org/wiki/Draft_(engineering)"
+            ],
+            [
+              "Core (manufacturing)",
+              "https://en.wikipedia.org/wiki/Core_(manufacturing)"
+            ]
+          ]
+        },
+        {
+          "id": "bad",
+          "label": "구배 0°·부적절 분할면(손상·언더컷)",
+          "refs": [
+            [
+              "Draft (engineering)",
+              "https://en.wikipedia.org/wiki/Draft_(engineering)"
+            ],
+            [
+              "Core (manufacturing)",
+              "https://en.wikipedia.org/wiki/Core_(manufacturing)"
+            ]
+          ]
+        }
+      ]
+    },
+    "7": {
+      "id": "flat-backup-rolling",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "13장 · 압연",
+      "title": "평압연 중립점 마찰 역전과 2단·4단 백업 롤",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 1524,
+      "question": "왜 중립점을 기준으로 마찰력 방향이 뒤집히고, 4단 백업 롤이 판 두께를 균일하게 유지하나요?",
+      "variants": [
+        {
+          "id": "two-high",
+          "label": "2단 압연(롤 휨 크라운 발생)",
+          "refs": [
+            [
+              "Rolling (metalworking)",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+            ]
+          ]
+        },
+        {
+          "id": "four-high",
+          "label": "4단 백업 롤 지지(균일 두께)",
+          "refs": [
+            [
+              "Rolling (metalworking)",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+            ]
+          ]
+        }
+      ]
+    },
+    "8": {
+      "id": "seamless-ring-rolling",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "13장 · 압연",
+      "title": "만네스만 회전 천공 vs 링 압연",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 1670,
+      "question": "외부에서 봉을 압축하는데 왜 중심이 벌어질까요? 링 압연에서 벽 두께가 감소하면 평균직경은 어떻게 변할까요?",
+      "variants": [
+        {
+          "id": "mannesmann",
+          "label": "만네스만 경사 롤 천공",
+          "refs": [
+            [
+              "Rolling (metalworking)",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+            ],
+            [
+              "Ring rolling",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)#Ring_rolling"
+            ]
+          ]
+        },
+        {
+          "id": "ring",
+          "label": "링 압연(벽 두께 감소 → 직경 확대)",
+          "refs": [
+            [
+              "Rolling (metalworking)",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+            ],
+            [
+              "Ring rolling",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)#Ring_rolling"
+            ]
+          ]
+        }
+      ]
+    },
+    "9": {
+      "id": "cluster-tandem-rolling",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "13장 · 다단·직렬 압연",
+      "title": "다단 클러스터(센지미어) 압연기와 직렬(탠덤) 연속 압연",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 189,
+      "question": "왜 초박판 압연에는 소구경 작업롤을 12~20단으로 둘러싸고, 직렬 스탠드에서는 뒤쪽 롤이 점점 빨리 돌아야 할까요?",
+      "variants": [
+        {
+          "id": "cluster",
+          "label": "다단 클러스터(센지미어 12단)",
+          "refs": [
+            [
+              "Sendzimir mill (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Sendzimir_mill"
+            ],
+            [
+              "Rolling (metalworking)",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+            ]
+          ]
+        },
+        {
+          "id": "tandem",
+          "label": "3스탠드 직렬(탠덤) 연속 압연",
+          "refs": [
+            [
+              "Sendzimir mill (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Sendzimir_mill"
+            ],
+            [
+              "Rolling (metalworking)",
+              "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+            ]
+          ]
+        }
+      ]
+    },
+    "10": {
+      "id": "forging-flash-grain",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "14장 · 단조",
+      "title": "형단조 플래시 교축과 단류선(단조 vs 절삭)",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 1936,
+      "question": "같은 리브를 눌러 만들 때와 깎아 만들 때 재료의 결은 어떻게 달라질까요?",
+      "variants": [
+        {
+          "id": "forging",
+          "label": "플래시 형단조(연속 단류선)",
+          "refs": [
+            [
+              "Forging (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Forging"
+            ]
+          ]
+        },
+        {
+          "id": "machined",
+          "label": "홈 밀링",
+          "refs": [
+            [
+              "Forging (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Forging"
+            ]
+          ]
+        }
+      ]
+    },
+    "11": {
+      "id": "extrusion-drawing",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "15장 · 압출",
+      "title": "직접·간접 압출과 사역대",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 2065,
+      "question": "왜 직접 압출은 초기에 하중 피크가 크고, 간접 압출은 용기 벽 마찰이 사라질까요?",
+      "variants": [
+        {
+          "id": "direct",
+          "label": "직접 압출(벽 마찰 + 사역대)",
+          "refs": [
+            [
+              "Extrusion (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Extrusion"
+            ]
+          ]
+        },
+        {
+          "id": "indirect",
+          "label": "간접 압출(벽 상대마찰 소거)",
+          "refs": [
+            [
+              "Extrusion (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Extrusion"
+            ]
+          ]
+        }
+      ]
+    },
+    "12": {
+      "id": "sheet-forming-fld-cupping",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "16장 · 판재 결함과 성형성 시험",
+      "title": "딥 드로잉 압축 주름·인장 찢어짐과 에릭슨 성형성 시험(FLD)",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 446,
+      "question": "왜 플랜지에서는 압축 주름이, 벽면 코너에서는 인장 찢어짐이 나며, 에릭슨 시험과 FLD 선도는 이를 어떻게 예측하나요?",
+      "variants": [
+        {
+          "id": "draw-defect",
+          "label": "딥 드로잉(주름 vs 건전 vs 찢어짐)",
+          "refs": [
+            [
+              "Forming limit diagram (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Forming_limit_diagram"
+            ],
+            [
+              "Erichsen test",
+              "https://en.wikipedia.org/wiki/Erichsen_test"
+            ]
+          ]
+        },
+        {
+          "id": "erichsen",
+          "label": "에릭슨(Erichsen) 커핑 성형성 시험",
+          "refs": [
+            [
+              "Forming limit diagram (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Forming_limit_diagram"
+            ],
+            [
+              "Erichsen test",
+              "https://en.wikipedia.org/wiki/Erichsen_test"
+            ]
+          ]
+        }
+      ]
+    },
+    "13": {
+      "id": "shearing-bending-springback",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "16장 · 전단·굽힘",
+      "title": "피어싱·블랭킹 전단 간극(버·파단면)과 V-굽힘 스프링백",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 684,
+      "question": "왜 전단 간극이 크면 버(Burr)가 커지고, V-굽힘 후 펀치를 올리면 판재가 다시 벌어질까요?",
+      "variants": [
+        {
+          "id": "shear",
+          "label": "피어싱/블랭킹과 전단 간극 c",
+          "refs": [
+            [
+              "Shearing (manufacturing)",
+              "https://en.wikipedia.org/wiki/Shearing_(manufacturing)"
+            ],
+            [
+              "Bending (metalworking)",
+              "https://en.wikipedia.org/wiki/Bending_(metalworking)"
+            ]
+          ]
+        },
+        {
+          "id": "bend",
+          "label": "V-굽힘과 스프링백",
+          "refs": [
+            [
+              "Shearing (manufacturing)",
+              "https://en.wikipedia.org/wiki/Shearing_(manufacturing)"
+            ],
+            [
+              "Bending (metalworking)",
+              "https://en.wikipedia.org/wiki/Bending_(metalworking)"
+            ]
+          ]
+        }
+      ]
+    },
+    "14": {
+      "id": "pm-sinter-am",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "17장 · 분말야금",
+      "title": "소결 목의 성장과 입자 간 거리",
+      "file": "scenes/p1_mfg_forming.js",
+      "line": 2275,
+      "question": "두 분말 입자의 목이 굵어지면 중심 사이 거리도 반드시 줄어들까요?",
+      "variants": [
+        {
+          "id": "surface",
+          "label": "표면 확산",
+          "refs": [
+            [
+              "Forschungszentrum Jülich · Solid-state sintering",
+              "https://apps.fz-juelich.de/ceramics/index.php?title=Solid-state_sintering"
+            ]
+          ]
+        },
+        {
+          "id": "boundary",
+          "label": "입계 확산",
+          "refs": [
+            [
+              "Forschungszentrum Jülich · Solid-state sintering",
+              "https://apps.fz-juelich.de/ceramics/index.php?title=Solid-state_sintering"
+            ]
+          ]
+        }
+      ]
+    },
+    "15": {
+      "id": "powder-press",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "17장 · 분말야금",
+      "title": "분말을 한쪽과 양쪽에서 누를 때",
+      "file": "scenes/p1c_powder.js",
+      "line": 55,
+      "question": "같은 높이까지 눌러도 가장 헐거운 곳의 위치가 왜 달라질까요?",
+      "variants": [
+        {
+          "id": "upper",
+          "label": "위에서만 압축",
+          "refs": [
+            [
+              "분말 야금 · 단방향/양방향 압축과 밀도 구배",
+              "https://en.wikipedia.org/wiki/Powder_metallurgy"
+            ],
+            [
+              "금속 분말의 양방향 압축과 벽 마찰 · Metals 8, 537",
+              "https://www.mdpi.com/2075-4701/8/7/537"
+            ]
+          ]
+        },
+        {
+          "id": "both",
+          "label": "위아래 동시 압축",
+          "refs": [
+            [
+              "분말 야금 · 단방향/양방향 압축과 밀도 구배",
+              "https://en.wikipedia.org/wiki/Powder_metallurgy"
+            ],
+            [
+              "금속 분말의 양방향 압축과 벽 마찰 · Metals 8, 537",
+              "https://www.mdpi.com/2075-4701/8/7/537"
+            ]
+          ]
+        }
+      ]
+    },
+    "16": {
+      "id": "plastics-blownfilm-blowmold",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "19장 · 고분자 필름·중공 성형",
+      "title": "블로운 필름(Blown Film) 수직 기포 압출과 중공 블로우 성형",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 876,
+      "question": "필름 기포와 중공 병은 각각 무엇으로 모양을 정할까요?",
+      "variants": [
+        {
+          "id": "blown-film",
+          "label": "블로운 필름(버블 타워·닙 롤)",
+          "refs": [
+            [
+              "Film blowing (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Film_blowing"
+            ],
+            [
+              "Blow molding",
+              "https://en.wikipedia.org/wiki/Blow_molding"
+            ]
+          ]
+        },
+        {
+          "id": "blow-mold",
+          "label": "패리슨 연신 블로우 성형(중공 병)",
+          "refs": [
+            [
+              "Film blowing (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Film_blowing"
+            ],
+            [
+              "Blow molding",
+              "https://en.wikipedia.org/wiki/Blow_molding"
+            ]
+          ]
+        }
+      ]
+    },
+    "17": {
+      "id": "binder-jetting",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "20장 · 적층제조",
+      "title": "바인더 분사와 레이저 소결",
+      "file": "scenes/p1c_powder.js",
+      "line": 145,
+      "question": "다리 아래를 가득 채운 가루는 언제, 어떻게 빠질까요?",
+      "variants": [
+        {
+          "id": "binder",
+          "label": "바인더 분사",
+          "refs": [
+            [
+              "Virginia Tech · Binder jetting",
+              "https://dreams.me.vt.edu/research/binder-jetting.html"
+            ],
+            [
+              "Formlabs · 고분자 SLS",
+              "https://formlabs.com/blog/what-is-selective-laser-sintering/"
+            ]
+          ]
+        },
+        {
+          "id": "sls",
+          "label": "고분자 레이저 소결",
+          "refs": [
+            [
+              "Virginia Tech · Binder jetting",
+              "https://dreams.me.vt.edu/research/binder-jetting.html"
+            ],
+            [
+              "Formlabs · 고분자 SLS",
+              "https://formlabs.com/blog/what-is-selective-laser-sintering/"
+            ]
+          ]
+        }
+      ]
+    },
+    "18": {
+      "id": "orthogonal-oblique-cutting",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "21장 · 절삭 원리",
+      "title": "직교절삭 전단각 vs 3차원 경사절삭",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 137,
+      "question": "경사각과 마찰각이 변할 때 전단면과 칩이 흘러나가는 방향은 어떻게 달라질까요?",
+      "variants": [
+        {
+          "id": "orthogonal",
+          "label": "2D 직교절삭(전단면·칩 두께비)",
+          "refs": [
+            [
+              "Wikipedia · Machining & Orthogonal Cutting",
+              "https://en.wikipedia.org/wiki/Machining"
+            ],
+            [
+              "MIT OpenCourseWare · Manufacturing Processes",
+              "https://ocw.mit.edu"
+            ]
+          ]
+        },
+        {
+          "id": "oblique",
+          "label": "3D 경사절삭(옆으로 흐르는 칩)",
+          "refs": [
+            [
+              "Wikipedia · Machining & Orthogonal Cutting",
+              "https://en.wikipedia.org/wiki/Machining"
+            ],
+            [
+              "MIT OpenCourseWare · Manufacturing Processes",
+              "https://ocw.mit.edu"
+            ]
+          ]
+        }
+      ]
+    },
+    "19": {
+      "id": "chip-bue-feedmarks",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "21장 · 절삭 원리",
+      "title": "칩의 3유형·구성인선과 노즈 반경 이송 자국",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 434,
+      "question": "이송량 f와 노즈 반경 R, 그리고 구성인선은 가공면 거칠기에 어떤 흔적을 남길까요?",
+      "variants": [
+        {
+          "id": "types",
+          "label": "연속·톱니·불연속 칩 비교",
+          "refs": [
+            [
+              "Wikipedia · Built-up Edge & Chip Formation",
+              "https://en.wikipedia.org/wiki/Chip_formation"
+            ],
+            [
+              "Sandvik Coromant · Turning Surface Finish",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        },
+        {
+          "id": "feedmarks",
+          "label": "노즈 반경 R 이송 자국과 구성인선",
+          "refs": [
+            [
+              "Wikipedia · Built-up Edge & Chip Formation",
+              "https://en.wikipedia.org/wiki/Chip_formation"
+            ],
+            [
+              "Sandvik Coromant · Turning Surface Finish",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        }
+      ]
+    },
+    "20": {
+      "id": "tool-wear-coating",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "22장 · 절삭공구",
+      "title": "공구 마멸(VB·KT)·절삭 온도장과 다층 피복 인서트",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 790,
+      "question": "절삭속도가 높아질수록 여유면(VB)·경사면(KT) 마멸과 다층 피복의 역할은 어떻게 달라질까요?",
+      "variants": [
+        {
+          "id": "wear",
+          "label": "여유면(VB)·경사면(KT) 마멸 진행",
+          "refs": [
+            [
+              "Wikipedia · Tool Wear & Taylor Equation",
+              "https://en.wikipedia.org/wiki/Tool_wear"
+            ],
+            [
+              "Sandvik Coromant · Tool Wear Analysis",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        },
+        {
+          "id": "coating",
+          "label": "TiC·Al₂O₃·TiN 다층 피복과 절삭유",
+          "refs": [
+            [
+              "Wikipedia · Tool Wear & Taylor Equation",
+              "https://en.wikipedia.org/wiki/Tool_wear"
+            ],
+            [
+              "Sandvik Coromant · Tool Wear Analysis",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        }
+      ]
+    },
+    "21": {
+      "id": "turning-threading-boring",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "23장 · 선삭과 구멍가공",
+      "title": "선반 외경·보링과 다중 패스 동기 나사 절삭",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 1053,
+      "question": "선반 주축 1회전당 정확히 피치 p만큼 전진하는 다중 패스 나사 가공은 어떻게 동기화될까요?",
+      "variants": [
+        {
+          "id": "threading",
+          "label": "다중 패스 60° V나사 선삭",
+          "refs": [
+            [
+              "Wikipedia · Threading (Manufacturing)",
+              "https://en.wikipedia.org/wiki/Threading_(manufacturing)"
+            ],
+            [
+              "Sandvik Coromant · Thread Turning",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        },
+        {
+          "id": "boring",
+          "label": "내경 보링바 확대(D₁→D₂)",
+          "refs": [
+            [
+              "Wikipedia · Threading (Manufacturing)",
+              "https://en.wikipedia.org/wiki/Threading_(manufacturing)"
+            ],
+            [
+              "Sandvik Coromant · Thread Turning",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        }
+      ]
+    },
+    "22": {
+      "id": "drilling-reaming-tapping",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "23장 · 선삭과 구멍가공",
+      "title": "트위스트 드릴·치즐 에지와 리밍·동기 태핑",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 1405,
+      "question": "드릴 중심 치즐 에지에서는 절삭속도가 0인데 어떻게 구멍이 뚫리며, 리밍과 태핑은 왜 다를까요?",
+      "variants": [
+        {
+          "id": "drill",
+          "label": "트위스트 드릴(치즐 압흔 vs 외주 절삭)",
+          "refs": [
+            [
+              "Wikipedia · Twist Drill & Chisel Edge",
+              "https://en.wikipedia.org/wiki/Drill_bit"
+            ],
+            [
+              "Sandvik Coromant · Drilling Principles",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        },
+        {
+          "id": "reamtap",
+          "label": "다날 리밍과 정·역회전 동기 태핑",
+          "refs": [
+            [
+              "Wikipedia · Twist Drill & Chisel Edge",
+              "https://en.wikipedia.org/wiki/Drill_bit"
+            ],
+            [
+              "Sandvik Coromant · Drilling Principles",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        }
+      ]
+    },
+    "23": {
+      "id": "milling-up-down-axes",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "24장 · 밀링과 형삭",
+      "title": "상향·하향 밀링(백래시 끌림)과 평·정면 밀링",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 1706,
+      "question": "하향 밀링에서는 왜 테이블 아래 이송나사-너트 백래시 유격만큼 공작물이 순간적으로 끌려갈까요?",
+      "variants": [
+        {
+          "id": "up",
+          "label": "상향 밀링(0→최대 · 나사 밀착)",
+          "refs": [
+            [
+              "Wikipedia · Milling (Machining)",
+              "https://en.wikipedia.org/wiki/Milling_(machining)"
+            ],
+            [
+              "Sandvik Coromant · Climb vs Conventional Milling",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        },
+        {
+          "id": "down",
+          "label": "하향 밀링(최대→0)",
+          "refs": [
+            [
+              "Wikipedia · Milling (Machining)",
+              "https://en.wikipedia.org/wiki/Milling_(machining)"
+            ],
+            [
+              "Sandvik Coromant · Climb vs Conventional Milling",
+              "https://www.sandvik.coromant.com"
+            ]
+          ]
+        }
+      ]
+    },
+    "24": {
+      "id": "gear-hobbing-forming",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "24장 · 기어 절삭",
+      "title": "기어 창성 호빙(다회전 연속) vs 총형커터 분할 절삭",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 1981,
+      "question": "리드각 경사 호브가 다회전하는 동안 기어 전 둘레 치폭은 왜 동시에 점진 창성될까요?",
+      "variants": [
+        {
+          "id": "hob",
+          "label": "호빙 창성(다회전 연속 동기)",
+          "refs": [
+            [
+              "Wikipedia · Hobbing",
+              "https://en.wikipedia.org/wiki/Hobbing"
+            ],
+            [
+              "Gleason · Gear Hobbing Fundamentals",
+              "https://www.gleason.com"
+            ]
+          ]
+        },
+        {
+          "id": "form",
+          "label": "총형커터(1홈 절삭 → 분할 회전)",
+          "refs": [
+            [
+              "Wikipedia · Hobbing",
+              "https://en.wikipedia.org/wiki/Hobbing"
+            ],
+            [
+              "Gleason · Gear Hobbing Fundamentals",
+              "https://www.gleason.com"
+            ]
+          ]
+        }
+      ]
+    },
+    "25": {
+      "id": "machining-center-chatter",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "25장 · 머시닝센터·공작기계 진동",
+      "title": "머시닝센터 자동공구교환(ATC)과 공작기계 재생 채터·안정 선도",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 1221,
+      "question": "왜 한 대에서 공구를 바꿔 다공정을 끝내는 머시닝센터가 유리하며, 특정 회전수에서만 떨림(채터)이 사라질까요?",
+      "variants": [
+        {
+          "id": "atc",
+          "label": "회전 매거진과 트윈 암 ATC",
+          "refs": [
+            [
+              "Machining center (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Machining_center"
+            ],
+            [
+              "Chatter (machining)",
+              "https://en.wikipedia.org/wiki/Chatter_(machining)"
+            ]
+          ]
+        },
+        {
+          "id": "chatter",
+          "label": "재생 채터와 안정 로브",
+          "refs": [
+            [
+              "Machining center (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Machining_center"
+            ],
+            [
+              "Chatter (machining)",
+              "https://en.wikipedia.org/wiki/Chatter_(machining)"
+            ]
+          ]
+        }
+      ]
+    },
+    "26": {
+      "id": "grinding-centerless-honing",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "26장 · 연삭과 다듬질",
+      "title": "센터리스 연삭 이송각과 실린더 호닝 교차 무늬",
+      "file": "scenes/p1_mfg_cutting.js",
+      "line": 2420,
+      "question": "센터 없이 원통이 회전하며 직진 이송되는 힘과 실린더 벽의 교차각 무늬는 어떻게 만들어질까요?",
+      "variants": [
+        {
+          "id": "centerless",
+          "label": "센터리스 관통이송 연삭(α 경사 조정숫돌)",
+          "refs": [
+            [
+              "Open University · Centreless grinding",
+              "https://www.open.edu/openlearn/science-maths-technology/engineering-technology/manupedia/centreless-grinding"
+            ],
+            [
+              "Wikipedia · Centerless Grinding",
+              "https://en.wikipedia.org/wiki/Centerless_grinding"
+            ],
+            [
+              "Wikipedia · Honing (Metalworking)",
+              "https://en.wikipedia.org/wiki/Honing_(metalworking)"
+            ]
+          ]
+        },
+        {
+          "id": "honing",
+          "label": "실린더 호닝(회전+왕복 교차각)",
+          "refs": [
+            [
+              "Open University · Centreless grinding",
+              "https://www.open.edu/openlearn/science-maths-technology/engineering-technology/manupedia/centreless-grinding"
+            ],
+            [
+              "Wikipedia · Centerless Grinding",
+              "https://en.wikipedia.org/wiki/Centerless_grinding"
+            ],
+            [
+              "Wikipedia · Honing (Metalworking)",
+              "https://en.wikipedia.org/wiki/Honing_(metalworking)"
+            ]
+          ]
+        }
+      ]
+    },
+    "27": {
+      "id": "nonconv-edm-fsw-welding",
+      "subject": [
+        "기계공작법"
+      ],
+      "unit": "27·30장 · 특수가공과 접합",
+      "title": "비접촉 방전가공(EDM)과 마찰교반용접(FSW)·용접 열영향부(HAZ)",
+      "file": "scenes/p1b_mfg_advanced.js",
+      "line": 1525,
+      "question": "왜 공구와 공작물이 닿지 않아도 단단한 금형강이 깎이고(EDM), 재료를 녹이지 않고도 판재가 붙을까요(FSW)?",
+      "variants": [
+        {
+          "id": "edm",
+          "label": "유전액 방전가공(형조 EDM)",
+          "refs": [
+            [
+              "TWI · FSW 공구 형상과 기능",
+              "https://www.twi-global.com/technical-knowledge/faqs/friction-stir-welding-tools"
+            ],
+            [
+              "Electrical discharge machining",
+              "https://en.wikipedia.org/wiki/Electrical_discharge_machining"
+            ],
+            [
+              "Friction stir welding",
+              "https://en.wikipedia.org/wiki/Friction_stir_welding"
+            ]
+          ]
+        },
+        {
+          "id": "fsw",
+          "label": "고상 마찰교반용접(FSW)과 HAZ",
+          "refs": [
+            [
+              "TWI · FSW 공구 형상과 기능",
+              "https://www.twi-global.com/technical-knowledge/faqs/friction-stir-welding-tools"
+            ],
+            [
+              "Electrical discharge machining",
+              "https://en.wikipedia.org/wiki/Electrical_discharge_machining"
+            ],
+            [
+              "Friction stir welding",
+              "https://en.wikipedia.org/wiki/Friction_stir_welding"
+            ]
+          ]
+        }
+      ]
+    },
+    "28": {
+      "id": "power-screw-selflock",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "5장 · 나사와 동력전달",
+      "title": "동력나사 리드각과 자립·볼스크루 효율",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 116,
+      "question": "왜 잭 나사는 손을 놓아도 내려오지 않는데, 볼스크루는 하중을 받으면 거꾸로 돌아갈까요?",
+      "variants": [
+        {
+          "id": "selflock",
+          "label": "미끄럼 나사 · 자립",
+          "refs": [
+            [
+              "동력나사(Leadscrew) 개요",
+              "https://en.wikipedia.org/wiki/Leadscrew"
+            ],
+            [
+              "Ball screw 효율 원리",
+              "https://en.wikipedia.org/wiki/Ball_screw"
+            ]
+          ]
+        },
+        {
+          "id": "backdrive",
+          "label": "볼스크루 · 역구동",
+          "refs": [
+            [
+              "동력나사(Leadscrew) 개요",
+              "https://en.wikipedia.org/wiki/Leadscrew"
+            ],
+            [
+              "Ball screw 효율 원리",
+              "https://en.wikipedia.org/wiki/Ball_screw"
+            ]
+          ]
+        }
+      ]
+    },
+    "29": {
+      "id": "bolt-preload-stiffness",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "5장 · 볼트 체결",
+      "title": "볼트 예압과 접합부 강성 삼각형(외력 분담비 C)",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 444,
+      "question": "외력 P가 증가할 때 볼트력은 왜 처음에는 C·P만 늘고, 접합면이 벌어진 뒤에는 P와 같아질까요?",
+      "variants": [
+        {
+          "id": "sealed",
+          "label": "충분한 예압(밀착 유지)",
+          "refs": [
+            [
+              "Bolted joint diagram 해설",
+              "https://en.wikipedia.org/wiki/Bolted_joint"
+            ]
+          ]
+        },
+        {
+          "id": "separated",
+          "label": "부족한 예압(접합면 개구)",
+          "refs": [
+            [
+              "Bolted joint diagram 해설",
+              "https://en.wikipedia.org/wiki/Bolted_joint"
+            ]
+          ]
+        }
+      ]
+    },
+    "30": {
+      "id": "eccentric-fastener-shear",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "5장 · 편심 이음",
+      "title": "편심 하중 볼트군의 직접·비틀림 전단 합성",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 697,
+      "question": "하중이 볼트군 도심을 벗어나면 어느 볼트가 가장 먼저 전단 파손될까요?",
+      "variants": [
+        {
+          "id": "rect4",
+          "label": "4볼트 직사각 배치",
+          "refs": [
+            [
+              "Eccentrically loaded bolted joints",
+              "https://en.wikipedia.org/wiki/Bolted_joint"
+            ]
+          ]
+        },
+        {
+          "id": "tri3",
+          "label": "3볼트 비대칭 배치",
+          "refs": [
+            [
+              "Eccentrically loaded bolted joints",
+              "https://en.wikipedia.org/wiki/Bolted_joint"
+            ]
+          ]
+        }
+      ]
+    },
+    "31": {
+      "id": "shaft-fatigue-keyway",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "7장 · 축 설계",
+      "title": "회전축 교번 굽힘·정적 비틀림 피로와 응력집중",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 937,
+      "question": "일정한 굽힘 하중을 받는 축이 회전할 때 왜 표면점 A는 피로 파괴에 취약해질까요?",
+      "variants": [
+        {
+          "id": "pointA",
+          "label": "표면점 A 교번 굽힘",
+          "refs": [
+            [
+              "Goodman relation 피로 선도",
+              "https://en.wikipedia.org/wiki/Goodman_relation"
+            ]
+          ]
+        },
+        {
+          "id": "fillet",
+          "label": "필릿 r/d 응력집중 비교",
+          "refs": [
+            [
+              "Goodman relation 피로 선도",
+              "https://en.wikipedia.org/wiki/Goodman_relation"
+            ]
+          ]
+        }
+      ]
+    },
+    "32": {
+      "id": "helical-spring-wahl",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "8장 · 스프링",
+      "title": "코일 스프링 단면 전단 중첩과 Wahl 곡률계수",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 1167,
+      "question": "압축 코일 스프링 소선 단면에서 왜 안쪽 섬유의 전단응력이 더 클까요?",
+      "variants": [
+        {
+          "id": "tightC",
+          "label": "작은 지수 C=4(내측 집중 큼)",
+          "refs": [
+            [
+              "Coil spring Wahl factor 개요",
+              "https://en.wikipedia.org/wiki/Coil_spring"
+            ]
+          ]
+        },
+        {
+          "id": "stdC",
+          "label": "표준 지수 C=10(완만)",
+          "refs": [
+            [
+              "Coil spring Wahl factor 개요",
+              "https://en.wikipedia.org/wiki/Coil_spring"
+            ]
+          ]
+        }
+      ]
+    },
+    "33": {
+      "id": "rolling-bearing-contact",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "9장 · 구름베어링",
+      "title": "구름베어링 접촉각과 배면(DB)·정면(DF) 조립",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 1378,
+      "question": "같은 테이퍼 롤러 베어링 한 쌍을 배면(DB)으로 조립하면 왜 모멘트 지지력이 훨씬 커질까요?",
+      "variants": [
+        {
+          "id": "dgb",
+          "label": "깊은홈 볼 · 단열",
+          "refs": [
+            [
+              "Tapered roller bearing 조립",
+              "https://en.wikipedia.org/wiki/Tapered_roller_bearing"
+            ]
+          ]
+        },
+        {
+          "id": "taperDB",
+          "label": "테이퍼 롤러 배면(DB) 쌍",
+          "refs": [
+            [
+              "Tapered roller bearing 조립",
+              "https://en.wikipedia.org/wiki/Tapered_roller_bearing"
+            ]
+          ]
+        }
+      ]
+    },
+    "34": {
+      "id": "involute-gear-mesh",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "10장 · 기어 일반",
+      "title": "인볼류트 스퍼기어 맞물림·작용선과 언더컷 간섭",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 1618,
+      "question": "왜 인볼류트 기어는 중심 거리가 조금 변해도 일정한 각속도비를 유지할 수 있을까요?",
+      "variants": [
+        {
+          "id": "std20",
+          "label": "20° · 18치",
+          "refs": [
+            [
+              "Involute gear 원리",
+              "https://en.wikipedia.org/wiki/Involute_gear"
+            ]
+          ]
+        },
+        {
+          "id": "undercut14",
+          "label": "14.5° · 10치",
+          "refs": [
+            [
+              "Involute gear 원리",
+              "https://en.wikipedia.org/wiki/Involute_gear"
+            ]
+          ]
+        }
+      ]
+    },
+    "35": {
+      "id": "planetary-gear-train",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "10장 · 복합 기어열",
+      "title": "유성기어열(선·유성·캐리어·링) 동력 분기와 변속비",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 2078,
+      "question": "선·유성·링 기어만으로 어떻게 한 장치에서 정회전 고감속과 역회전을 전환할까요?",
+      "variants": [
+        {
+          "id": "ringFixed",
+          "label": "링 고정(고토크 감속)",
+          "refs": [
+            [
+              "Epicyclic gearing 원리",
+              "https://en.wikipedia.org/wiki/Epicyclic_gearing"
+            ]
+          ]
+        },
+        {
+          "id": "carrierFixed",
+          "label": "캐리어 고정(역회전 감속)",
+          "refs": [
+            [
+              "Epicyclic gearing 원리",
+              "https://en.wikipedia.org/wiki/Epicyclic_gearing"
+            ]
+          ]
+        }
+      ]
+    },
+    "36": {
+      "id": "gear-3d-force-types",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "11장 · 기어 설계",
+      "title": "스퍼·헬리컬·베벨·웜기어와 3차원 맞물림 분력",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 1854,
+      "question": "헬리컬·베벨·웜기어로 바꿀 때 베어링이 견뎌야 하는 축방향 추력 Wa는 왜 크게 달라질까요?",
+      "variants": [
+        {
+          "id": "helical",
+          "label": "헬리컬(ψ → 축추력)",
+          "refs": [
+            [
+              "Helical & bevel gears force basics",
+              "https://en.wikipedia.org/wiki/Gear"
+            ]
+          ]
+        },
+        {
+          "id": "bevel",
+          "label": "베벨(90° 교차 원추)",
+          "refs": [
+            [
+              "Helical & bevel gears force basics",
+              "https://en.wikipedia.org/wiki/Gear"
+            ]
+          ]
+        },
+        {
+          "id": "worm",
+          "label": "웜·웜기어(고감속)",
+          "refs": [
+            [
+              "Helical & bevel gears force basics",
+              "https://en.wikipedia.org/wiki/Gear"
+            ]
+          ]
+        }
+      ]
+    },
+    "37": {
+      "id": "clutch-brake-selfenergizing",
+      "subject": [
+        "기계요소설계"
+      ],
+      "unit": "12장 · 클러치·브레이크",
+      "title": "드럼 브레이크 자기배력·자기록킹과 원판 클러치",
+      "file": "scenes/p2_machine_elements.js",
+      "line": 2300,
+      "question": "드럼 회전 방향을 반대로 바꾸기만 해도 왜 제동 토크와 조작력이 극단적으로 달라질까요?",
+      "variants": [
+        {
+          "id": "energizing",
+          "label": "드럼 정회전(자기배력)",
+          "refs": [
+            [
+              "Drum brake self-energizing",
+              "https://en.wikipedia.org/wiki/Drum_brake"
+            ],
+            [
+              "Clutch design basics",
+              "https://en.wikipedia.org/wiki/Clutch"
+            ]
+          ]
+        },
+        {
+          "id": "deenergizing",
+          "label": "드럼 역회전(자기감력)",
+          "refs": [
+            [
+              "Drum brake self-energizing",
+              "https://en.wikipedia.org/wiki/Drum_brake"
+            ],
+            [
+              "Clutch design basics",
+              "https://en.wikipedia.org/wiki/Clutch"
+            ]
+          ]
+        },
+        {
+          "id": "discClutch",
+          "label": "원판 클러치(마모·압력)",
+          "refs": [
+            [
+              "Drum brake self-energizing",
+              "https://en.wikipedia.org/wiki/Drum_brake"
+            ],
+            [
+              "Clutch design basics",
+              "https://en.wikipedia.org/wiki/Clutch"
+            ]
+          ]
+        }
+      ]
+    },
+    "38": {
+      "id": "torsion-warping-thinwall",
+      "subject": [
+        "고체역학"
+      ],
+      "unit": "9장 · 비틀림",
+      "title": "원형축 vs 사각축 뒤틀림(Warping)과 박벽관 전단흐름",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 483,
+      "question": "왜 사각축은 모서리에서 전단응력이 0이고, 박벽관은 얇은 슬릿 하나만 내어도 강성이 300분의 1로 무너질까요?",
+      "variants": [
+        {
+          "id": "solid_compare",
+          "label": "원형축(평면 유지) vs 사각축(면외 뒤틀림)",
+          "refs": [
+            [
+              "Torsion (mechanics)",
+              "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+            ],
+            [
+              "Bredt formula / thin-walled torsion",
+              "https://en.wikipedia.org/wiki/Shear_flow"
+            ]
+          ]
+        },
+        {
+          "id": "thinwall_compare",
+          "label": "폐단면 박벽관 vs 슬릿 개방관(강성 급락)",
+          "refs": [
+            [
+              "Torsion (mechanics)",
+              "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+            ],
+            [
+              "Bredt formula / thin-walled torsion",
+              "https://en.wikipedia.org/wiki/Shear_flow"
+            ]
+          ]
+        }
+      ]
+    },
+    "39": {
+      "id": "ibeam-bending-shearflow",
+      "subject": [
+        "고체역학"
+      ],
+      "unit": "10장 · 보의 응력",
+      "title": "I형보 굽힘응력과 복부·플랜지 전단흐름",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 889,
+      "question": "왜 I형보는 재료를 위·아래 플랜지로 몰아 배치하며, 두 판을 결합하지 않고 포개기만 하면 강성이 4분의 1로 줄어들까요?",
+      "variants": [
+        {
+          "id": "ibeam",
+          "label": "세운 I형보(높은 I)",
+          "refs": [
+            [
+              "Shear flow in beams",
+              "https://en.wikipedia.org/wiki/Shear_flow"
+            ],
+            [
+              "Euler-Bernoulli beam theory",
+              "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+            ]
+          ]
+        },
+        {
+          "id": "unbonded",
+          "label": "미결합 적층 두 판(층간 미끄럼)",
+          "refs": [
+            [
+              "Shear flow in beams",
+              "https://en.wikipedia.org/wiki/Shear_flow"
+            ],
+            [
+              "Euler-Bernoulli beam theory",
+              "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+            ]
+          ]
+        }
+      ]
+    },
+    "40": {
+      "id": "stress-cut-mohr3d",
+      "subject": [
+        "고체역학"
+      ],
+      "unit": "11장 · 응력 변환",
+      "title": "경사 절단면 응력 변환과 모어원 동기",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 161,
+      "question": "외부 하중이 같은데 절단면을 θ만큼 기울이면 법선·전단응력이 왜 모어원에서 정확히 2θ만큼 돌까요?",
+      "variants": [
+        {
+          "id": "general",
+          "label": "일반 평면응력 조합",
+          "refs": [
+            [
+              "Mohr circle (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+            ],
+            [
+              "Plane stress transformation",
+              "https://en.wikipedia.org/wiki/Cauchy_stress_tensor"
+            ]
+          ]
+        },
+        {
+          "id": "pure_shear",
+          "label": "순수 전단(비틀림 상태)",
+          "refs": [
+            [
+              "Mohr circle (Wikipedia)",
+              "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+            ],
+            [
+              "Plane stress transformation",
+              "https://en.wikipedia.org/wiki/Cauchy_stress_tensor"
+            ]
+          ]
+        }
+      ]
+    },
+    "41": {
+      "id": "vessel-eccentric-combined",
+      "subject": [
+        "고체역학"
+      ],
+      "unit": "12장 · 평면응력 응용",
+      "title": "박벽 압력용기 두 절단 방향(σθ = 2σz)과 편심 압축 핵",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 1228,
+      "question": "압력용기를 어떤 방향으로 자르느냐에 따라 버티는 힘은 어떻게 달라질까요? 편심 압축에서는 어느 쪽이 먼저 인장으로 바뀔까요?",
+      "variants": [
+        {
+          "id": "vessel",
+          "label": "원통 압력용기(종단면 vs 횡단면)",
+          "refs": [
+            [
+              "Cylinder stress / Thin-walled pressure vessel",
+              "https://en.wikipedia.org/wiki/Cylinder_stress"
+            ],
+            [
+              "Middle-third rule (kern)",
+              "https://en.wikipedia.org/wiki/Core_(geometry)"
+            ]
+          ]
+        },
+        {
+          "id": "eccentric",
+          "label": "편심 압축 기둥(중립축 이동·핵 경계)",
+          "refs": [
+            [
+              "Cylinder stress / Thin-walled pressure vessel",
+              "https://en.wikipedia.org/wiki/Cylinder_stress"
+            ],
+            [
+              "Middle-third rule (kern)",
+              "https://en.wikipedia.org/wiki/Core_(geometry)"
+            ]
+          ]
+        }
+      ]
+    },
+    "42": {
+      "id": "column-buckling-modes",
+      "subject": [
+        "고체역학"
+      ],
+      "unit": "14장 · 기둥 좌굴",
+      "title": "오일러 기둥 좌굴 4대 지지 경계조건과 유효길이 KL",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 1556,
+      "question": "길이·단면·재질이 완전히 같은 기둥인데 지지 조건만 바꾸면 좌굴 하중이 왜 1 : 4 : 8.16 : 16배로 벌어질까요?",
+      "variants": [
+        {
+          "id": "four_modes",
+          "label": "4경계조건 동시 하중 증가",
+          "refs": [
+            [
+              "Euler critical load (Buckling)",
+              "https://en.wikipedia.org/wiki/Buckling"
+            ]
+          ]
+        },
+        {
+          "id": "contrast_two",
+          "label": "고정-자유 vs 고정-고정 정밀 대비",
+          "refs": [
+            [
+              "Euler critical load (Buckling)",
+              "https://en.wikipedia.org/wiki/Buckling"
+            ]
+          ]
+        }
+      ]
+    },
+    "43": {
+      "id": "yield-surfaces-vonmises",
+      "subject": [
+        "피로파괴 및 소성역학",
+        "기계요소설계"
+      ],
+      "unit": "2장 · 항복 조건",
+      "title": "3차원 주응력 공간의 Tresca 육각기둥 vs von Mises 원기둥",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 1743,
+      "question": "정수압 축을 둘러싼 원기둥(von Mises)과 내접 육각기둥(Tresca)이 왜 순수 전단 상태에서 15.5% 차이를 보일까요?",
+      "variants": [
+        {
+          "id": "full_3d",
+          "label": "3D 주응력 전체 곡면",
+          "refs": [
+            [
+              "von Mises yield criterion",
+              "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion"
+            ],
+            [
+              "Tresca yield criterion",
+              "https://en.wikipedia.org/wiki/Yield_(engineering)"
+            ]
+          ]
+        },
+        {
+          "id": "plane_slice",
+          "label": "σ₃ = 0 평면응력 단면 절개",
+          "refs": [
+            [
+              "von Mises yield criterion",
+              "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion"
+            ],
+            [
+              "Tresca yield criterion",
+              "https://en.wikipedia.org/wiki/Yield_(engineering)"
+            ]
+          ]
+        }
+      ]
+    },
+    "44": {
+      "id": "fracture-modes-fatigue",
+      "subject": [
+        "피로파괴 및 소성역학"
+      ],
+      "unit": "3·4장 · 파괴역학·피로",
+      "title": "파괴역학 균열 3모드(I·II·III)와 피로 균열 진전",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 2017,
+      "question": "균열 선단 응력은 왜 r⁻¹/²로 발산하지만 실제로는 소성역 rp로 완화되며, 피로 균열은 왜 파단면 비치마크를 남길까요?",
+      "variants": [
+        {
+          "id": "modes",
+          "label": "균열 변위 3모드(I 열림 · II 면내 전단 · III 면외 찢김)",
+          "refs": [
+            [
+              "Fracture mechanics",
+              "https://en.wikipedia.org/wiki/Fracture_mechanics"
+            ],
+            [
+              "Paris law",
+              "https://en.wikipedia.org/wiki/Paris%27_law"
+            ]
+          ]
+        },
+        {
+          "id": "fatigue",
+          "label": "반복하중 피로 진전(비치마크 → 최종 취성 파단)",
+          "refs": [
+            [
+              "Fracture mechanics",
+              "https://en.wikipedia.org/wiki/Fracture_mechanics"
+            ],
+            [
+              "Paris law",
+              "https://en.wikipedia.org/wiki/Paris%27_law"
+            ]
+          ]
+        }
+      ]
+    },
+    "45": {
+      "id": "fem-cst-q4-locking",
+      "subject": [
+        "유한요소해석"
+      ],
+      "unit": "6·7장 · CST와 Q4 요소",
+      "title": "유한요소 CST 전단 잠김(Shear Locking) vs Q4 요소 수렴",
+      "file": "scenes/p3_solids_fem.js",
+      "line": 2487,
+      "question": "외팔보를 CST 삼각형 요소로 거칠게 나누면 왜 실제 처짐의 절반도 못 나오고 지나치게 뻣뻣해질까요?",
+      "variants": [
+        {
+          "id": "cst",
+          "label": "CST 삼각형 거친 격자(과도한 강성·처짐 과소평가)",
+          "refs": [
+            [
+              "Finite element method",
+              "https://en.wikipedia.org/wiki/Finite_element_method"
+            ],
+            [
+              "Shear locking (FEM)",
+              "https://en.wikipedia.org/wiki/Shear_locking"
+            ]
+          ]
+        },
+        {
+          "id": "q4",
+          "label": "Q4 사각형 격자(보 기준과 비교)",
+          "refs": [
+            [
+              "Finite element method",
+              "https://en.wikipedia.org/wiki/Finite_element_method"
+            ],
+            [
+              "Shear locking (FEM)",
+              "https://en.wikipedia.org/wiki/Shear_locking"
+            ]
+          ]
+        }
+      ]
+    },
+    "46": {
+      "id": "crystal-cells-miller",
+      "subject": [
+        "기계재료"
+      ],
+      "unit": "3장 · 결정 구조",
+      "title": "BCC·FCC·HCP 충전율과 FCC 결정면",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 146,
+      "question": "왜 같은 금속 원자도 배열 방식(BCC·FCC·HCP)에 따라 충전율과 소성 변형성이 달라질까요?",
+      "variants": [
+        {
+          "id": "compare",
+          "label": "BCC(68%) · FCC(74%) · HCP(74%) 비교",
+          "refs": [
+            [
+              "Wikipedia · Atomic packing factor",
+              "https://en.wikipedia.org/wiki/Atomic_packing_factor"
+            ],
+            [
+              "Wikipedia · Miller index",
+              "https://en.wikipedia.org/wiki/Miller_index"
+            ]
+          ]
+        },
+        {
+          "id": "miller",
+          "label": "FCC 결정면 · 밀러 지수",
+          "refs": [
+            [
+              "Wikipedia · Atomic packing factor",
+              "https://en.wikipedia.org/wiki/Atomic_packing_factor"
+            ],
+            [
+              "Wikipedia · Miller index",
+              "https://en.wikipedia.org/wiki/Miller_index"
+            ]
+          ]
+        }
+      ]
+    },
+    "47": {
+      "id": "dislocation-strengthening",
+      "subject": [
+        "기계재료"
+      ],
+      "unit": "5·8장 · 결함·강화",
+      "title": "칼날전위(Edge Dislocation) 활주와 석출물 강화",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 578,
+      "question": "금속은 이론 전단강도보다 훨씬 낮은 힘에서 변형되는데, 석출물은 어떻게 전위를 막아 강도를 높일까요?",
+      "variants": [
+        {
+          "id": "glide",
+          "label": "단결정 자유 활주(낮은 전단응력)",
+          "refs": [
+            [
+              "Wikipedia · Dislocation",
+              "https://en.wikipedia.org/wiki/Dislocation"
+            ],
+            [
+              "Wikipedia · Precipitation hardening",
+              "https://en.wikipedia.org/wiki/Precipitation_hardening"
+            ]
+          ]
+        },
+        {
+          "id": "orowan",
+          "label": "석출물 Orowan 휨·차단(강화)",
+          "refs": [
+            [
+              "Wikipedia · Dislocation",
+              "https://en.wikipedia.org/wiki/Dislocation"
+            ],
+            [
+              "Wikipedia · Precipitation hardening",
+              "https://en.wikipedia.org/wiki/Precipitation_hardening"
+            ]
+          ]
+        }
+      ]
+    },
+    "48": {
+      "id": "tensile-necking-composites",
+      "subject": [
+        "기계재료"
+      ],
+      "unit": "7·13장 · 기계적 성질·복합재",
+      "title": "인장 네킹(컵앤콘) vs 섬유강화 복합재 이방성",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 1175,
+      "question": "왜 연성 금속은 최대하중 이후 가운데가 잘록해지며, 탄소섬유 복합재는 섬유 각도만 틀어도 강도가 급락할까요?",
+      "variants": [
+        {
+          "id": "necking",
+          "label": "연성 금속 인장 네킹",
+          "refs": [
+            [
+              "Wikipedia · Stress–strain curve",
+              "https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve"
+            ],
+            [
+              "Wikipedia · Tsai–Hill criterion",
+              "https://en.wikipedia.org/wiki/Tsai%E2%80%93Hill_failure_criterion"
+            ]
+          ]
+        },
+        {
+          "id": "composite",
+          "label": "일방향 탄소섬유 복합재 방향성",
+          "refs": [
+            [
+              "Wikipedia · Stress–strain curve",
+              "https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve"
+            ],
+            [
+              "Wikipedia · Tsai–Hill criterion",
+              "https://en.wikipedia.org/wiki/Tsai%E2%80%93Hill_failure_criterion"
+            ]
+          ]
+        }
+      ]
+    },
+    "49": {
+      "id": "fe-c-ttt-martensite",
+      "subject": [
+        "기계재료"
+      ],
+      "unit": "10·11장 · 상태도·상변태",
+      "title": "Fe–C 상태도와 급랭 조직",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 1033,
+      "question": "탄소량이 같아도 어떤 강에는 줄무늬가, 어떤 강에는 바늘 모양이 생기는 이유는 뭘까요?",
+      "variants": [
+        {
+          "id": "equilibrium",
+          "label": "서랭 · 공석 변태",
+          "refs": [
+            [
+              "Cambridge · Bain 격자 대응",
+              "https://www.phase-trans.msm.cam.ac.uk/2003/Lattices/bain.html"
+            ],
+            [
+              "Princeton · 공석 변태",
+              "https://www.princeton.edu/~maelabs/mae324/09/09mae_35.htm"
+            ],
+            [
+              "van Bohemen · Ms 경험식",
+              "https://doi.org/10.1179/1743284711Y.0000000097"
+            ],
+            [
+              "Materials · Koistinen–Marburger 식",
+              "https://www.mdpi.com/1996-1944/12/14/2327"
+            ]
+          ]
+        },
+        {
+          "id": "quench",
+          "label": "급랭 · 마텐자이트",
+          "refs": [
+            [
+              "Cambridge · Bain 격자 대응",
+              "https://www.phase-trans.msm.cam.ac.uk/2003/Lattices/bain.html"
+            ],
+            [
+              "Princeton · 공석 변태",
+              "https://www.princeton.edu/~maelabs/mae324/09/09mae_35.htm"
+            ],
+            [
+              "van Bohemen · Ms 경험식",
+              "https://doi.org/10.1179/1743284711Y.0000000097"
+            ],
+            [
+              "Materials · Koistinen–Marburger 식",
+              "https://www.mdpi.com/1996-1944/12/14/2327"
+            ]
+          ]
+        }
+      ]
+    },
+    "50": {
+      "id": "instant-center-mechanisms",
+      "subject": [
+        "동역학"
+      ],
+      "unit": "16장 · 강체 평면운동",
+      "title": "구름 바퀴·슬라이더-크랭크의 순간회전중심(IC)",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 1455,
+      "question": "병진과 회전이 동시에 일어나는 강체에서 어느 점의 속도가 0이며, 왜 피스톤 가속도는 상·하사점에서 비대칭일까요?",
+      "variants": [
+        {
+          "id": "wheel",
+          "label": "순수 구름 바퀴(접점 0 · 중심 v · 정점 2v)",
+          "refs": [
+            [
+              "Wikipedia · Instant centre of rotation",
+              "https://en.wikipedia.org/wiki/Instant_centre_of_rotation"
+            ],
+            [
+              "Wikipedia · Slider-crank linkage",
+              "https://en.wikipedia.org/wiki/Slider-crank_linkage"
+            ]
+          ]
+        },
+        {
+          "id": "slider",
+          "label": "슬라이더-크랭크(IC 교점과 비대칭 피스톤 가속도)",
+          "refs": [
+            [
+              "Wikipedia · Instant centre of rotation",
+              "https://en.wikipedia.org/wiki/Instant_centre_of_rotation"
+            ],
+            [
+              "Wikipedia · Slider-crank linkage",
+              "https://en.wikipedia.org/wiki/Slider-crank_linkage"
+            ]
+          ]
+        }
+      ]
+    },
+    "51": {
+      "id": "gyroscope-coriolis-3d",
+      "subject": [
+        "동역학"
+      ],
+      "unit": "16·19장 · 3D 회전운동",
+      "title": "자이로스코프 세차운동과 회전판 코리올리 가속도",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 1749,
+      "question": "고속 회전하는 팽이는 왜 중력 토크를 받아도 넘어지지 않고 수평으로 도는 세차운동을 할까요?",
+      "variants": [
+        {
+          "id": "gyro",
+          "label": "자이로스코프 수평 세차",
+          "refs": [
+            [
+              "Wikipedia · Precession",
+              "https://en.wikipedia.org/wiki/Precession"
+            ],
+            [
+              "Wikipedia · Coriolis force",
+              "https://en.wikipedia.org/wiki/Coriolis_force"
+            ]
+          ]
+        },
+        {
+          "id": "coriolis",
+          "label": "회전 원판 위의 코리올리 편향",
+          "refs": [
+            [
+              "Wikipedia · Precession",
+              "https://en.wikipedia.org/wiki/Precession"
+            ],
+            [
+              "Wikipedia · Coriolis force",
+              "https://en.wikipedia.org/wiki/Coriolis_force"
+            ]
+          ]
+        }
+      ]
+    },
+    "52": {
+      "id": "sdof-phase-isolation",
+      "subject": [
+        "진동공학"
+      ],
+      "unit": "3장 · 조화가진",
+      "title": "1자유도 공진·위상 반전과 진동 절연(r > √2)",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 2012,
+      "question": "주파수비가 1일 때 외력과 기초 변위에 대한 위상 지연은 어떻게 다르며, 어느 구간에서 기초 진동이 줄어들까요?",
+      "variants": [
+        {
+          "id": "force",
+          "label": "외력 가진(위상 0°→90°→180°)",
+          "refs": [
+            [
+              "Wikipedia · Vibration isolation",
+              "https://en.wikipedia.org/wiki/Vibration_isolation"
+            ],
+            [
+              "Wikipedia · Resonance",
+              "https://en.wikipedia.org/wiki/Resonance"
+            ]
+          ]
+        },
+        {
+          "id": "base",
+          "label": "기초 가진 진동 절연(r > √2 저감)",
+          "refs": [
+            [
+              "Wikipedia · Vibration isolation",
+              "https://en.wikipedia.org/wiki/Vibration_isolation"
+            ],
+            [
+              "Wikipedia · Resonance",
+              "https://en.wikipedia.org/wiki/Resonance"
+            ]
+          ]
+        }
+      ]
+    },
+    "53": {
+      "id": "tuned-absorber-whirling",
+      "subject": [
+        "진동공학",
+        "기계요소설계"
+      ],
+      "unit": "5장 · 2자유도·위험속도",
+      "title": "2자유도 동흡진기(TMD)와 회전축 위험속도(Whirling)",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 2239,
+      "question": "동조점에 감쇠가 있으면 주 질량도 움직일까요? 회전축의 휨 모드가 바뀌면 절점은 어디에 생길까요?",
+      "variants": [
+        {
+          "id": "tmd",
+          "label": "동흡진기 · 미소 감쇠",
+          "refs": [
+            [
+              "Wikipedia · Tuned mass damper",
+              "https://en.wikipedia.org/wiki/Tuned_mass_damper"
+            ],
+            [
+              "Wikipedia · Critical speed",
+              "https://en.wikipedia.org/wiki/Critical_speed"
+            ]
+          ]
+        },
+        {
+          "id": "whirl",
+          "label": "편심 회전축 1·2차 휨 고유모드",
+          "refs": [
+            [
+              "Wikipedia · Tuned mass damper",
+              "https://en.wikipedia.org/wiki/Tuned_mass_damper"
+            ],
+            [
+              "Wikipedia · Critical speed",
+              "https://en.wikipedia.org/wiki/Critical_speed"
+            ]
+          ]
+        }
+      ]
+    },
+    "54": {
+      "id": "robot-dh-kinematics",
+      "subject": [
+        "로봇·메카트로닉스"
+      ],
+      "unit": "로봇 기구학",
+      "title": "다관절 로봇 정기구학(D-H 좌표계)과 특이점",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 2556,
+      "question": "각 관절의 RGB 좌표계(D-H 파라미터)가 연쇄적으로 회전해 끝단 위치를 정할 때, 팔을 쭉 펴면 왜 제어 불능(특이점)이 될까요?",
+      "variants": [
+        {
+          "id": "normal",
+          "label": "기본 작업 궤적",
+          "refs": [
+            [
+              "Wikipedia · Denavit–Hartenberg parameters",
+              "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters"
+            ],
+            [
+              "Wikipedia · Forward kinematics",
+              "https://en.wikipedia.org/wiki/Forward_kinematics"
+            ]
+          ]
+        },
+        {
+          "id": "singular",
+          "label": "팔 신장 예시",
+          "refs": [
+            [
+              "Wikipedia · Denavit–Hartenberg parameters",
+              "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters"
+            ],
+            [
+              "Wikipedia · Forward kinematics",
+              "https://en.wikipedia.org/wiki/Forward_kinematics"
+            ]
+          ]
+        }
+      ]
+    },
+    "55": {
+      "id": "actuator-stepper-leadscrew",
+      "subject": [
+        "로봇·메카트로닉스"
+      ],
+      "unit": "액추에이터",
+      "title": "스테퍼 상 여자와 볼스크루 직선 이송",
+      "file": "scenes/p4_5_mat_dyn_vib.js",
+      "line": 2770,
+      "question": "전류 펄스가 어떻게 회전자 이빨을 한 걸음씩 돌리고, 볼스크루 리드 p는 이송 속도와 반사 관성에 어떤 영향을 줄까요?",
+      "variants": [
+        {
+          "id": "stepper",
+          "label": "고정자 상 여자 스텝 회전",
+          "refs": [
+            [
+              "Wikipedia · Stepper motor",
+              "https://en.wikipedia.org/wiki/Stepper_motor"
+            ],
+            [
+              "Wikipedia · Ball screw",
+              "https://en.wikipedia.org/wiki/Ball_screw"
+            ]
+          ]
+        },
+        {
+          "id": "ballscrew",
+          "label": "모터·커플링·볼스크루 이송",
+          "refs": [
+            [
+              "Wikipedia · Stepper motor",
+              "https://en.wikipedia.org/wiki/Stepper_motor"
+            ],
+            [
+              "Wikipedia · Ball screw",
+              "https://en.wikipedia.org/wiki/Ball_screw"
+            ]
+          ]
+        }
+      ]
+    },
+    "56": {
+      "id": "venturi-egl-cavitation",
+      "subject": [
+        "유체역학"
+      ],
+      "unit": "5·8장 · 에너지선·캐비테이션",
+      "title": "벤투리관 EGL/HGL 수두선과 캐비테이션",
+      "file": "scenes/p6_thermo_fluids.js",
+      "line": 210,
+      "question": "유량이 커질 때 벤투리 목에서 압력 수두가 증기압 아래로 떨어지면 어떤 일이 일어날까요?",
+      "variants": [
+        {
+          "id": "normal",
+          "label": "정상 유동(압력 회복·손실)",
+          "refs": [
+            [
+              "Wikipedia — Venturi effect",
+              "https://en.wikipedia.org/wiki/Venturi_effect"
+            ],
+            [
+              "Wikipedia — Cavitation",
+              "https://en.wikipedia.org/wiki/Cavitation"
+            ],
+            [
+              "Wikipedia — Hydraulic grade line",
+              "https://en.wikipedia.org/wiki/Hydraulic_head"
+            ]
+          ]
+        },
+        {
+          "id": "cavitation",
+          "label": "고유량 캐비테이션(P < Pᵥ 기포)",
+          "refs": [
+            [
+              "Wikipedia — Venturi effect",
+              "https://en.wikipedia.org/wiki/Venturi_effect"
+            ],
+            [
+              "Wikipedia — Cavitation",
+              "https://en.wikipedia.org/wiki/Cavitation"
+            ],
+            [
+              "Wikipedia — Hydraulic grade line",
+              "https://en.wikipedia.org/wiki/Hydraulic_head"
+            ]
+          ]
+        }
+      ]
+    },
+    "57": {
+      "id": "pipe-bl-separation",
+      "subject": [
+        "유체역학"
+      ],
+      "unit": "8·9장 · 내부·외부 유동",
+      "title": "원관 경계층 발달(포물면)과 원주 후류 박리",
+      "file": "scenes/p6_thermo_fluids.js",
+      "line": 617,
+      "question": "원관 안과 원기둥 바깥에서 벽 가까이의 유동은 어떻게 달라질까요?",
+      "variants": [
+        {
+          "id": "pipe",
+          "label": "원관 입구 경계층 발달",
+          "refs": [
+            [
+              "Wikipedia — Hagen–Poiseuille equation",
+              "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"
+            ],
+            [
+              "Wikipedia — Drag crisis",
+              "https://en.wikipedia.org/wiki/Drag_crisis"
+            ]
+          ]
+        },
+        {
+          "id": "cylinder",
+          "label": "원주 외부 유동 박리",
+          "refs": [
+            [
+              "Wikipedia — Hagen–Poiseuille equation",
+              "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"
+            ],
+            [
+              "Wikipedia — Drag crisis",
+              "https://en.wikipedia.org/wiki/Drag_crisis"
+            ]
+          ]
+        }
+      ]
+    },
+    "58": {
+      "id": "thermo-cycles-3d",
+      "subject": [
+        "열역학"
+      ],
+      "unit": "8·9장 · 동력 사이클",
+      "title": "이상 오토 사이클과 브레이튼 사이클",
+      "file": "scenes/p6_thermo_fluids.js",
+      "line": 2129,
+      "question": "피스톤이 멈춰 있을 때도 압력은 변할까요? 가스터빈에서 열을 받을 때는 무엇이 일정할까요?",
+      "variants": [
+        {
+          "id": "otto",
+          "label": "오토 · 밀폐 실린더",
+          "refs": [
+            [
+              "Wikipedia — Otto cycle",
+              "https://en.wikipedia.org/wiki/Otto_cycle"
+            ],
+            [
+              "Wikipedia — Brayton cycle",
+              "https://en.wikipedia.org/wiki/Brayton_cycle"
+            ]
+          ]
+        },
+        {
+          "id": "brayton",
+          "label": "브레이튼 압축기-연소기-터빈",
+          "refs": [
+            [
+              "Wikipedia — Otto cycle",
+              "https://en.wikipedia.org/wiki/Otto_cycle"
+            ],
+            [
+              "Wikipedia — Brayton cycle",
+              "https://en.wikipedia.org/wiki/Brayton_cycle"
+            ]
+          ]
+        }
+      ]
+    },
+    "59": {
+      "id": "fin-conduction-viewfactor",
+      "subject": [
+        "열전달"
+      ],
+      "unit": "3·13장 · 핀·복사",
+      "title": "방열 핀 3D 온도 구배와 복사 형태계수 F₁₂",
+      "file": "scenes/p6_thermo_fluids.js",
+      "line": 1704,
+      "question": "열전도도가 다른 핀의 온도 분포와 두 표면 거리비에 따른 복사 에너지 도달률 F₁₂는 어떻게 변할까요?",
+      "variants": [
+        {
+          "id": "fin",
+          "label": "방열 핀 온도장(Cu vs SS)",
+          "refs": [
+            [
+              "Wikipedia — Fin (extended surface)",
+              "https://en.wikipedia.org/wiki/Fin_(extended_surface)"
+            ],
+            [
+              "Wikipedia — View factor",
+              "https://en.wikipedia.org/wiki/View_factor"
+            ]
+          ]
+        },
+        {
+          "id": "rad",
+          "label": "복사 형태계수 F₁₂(평행 판)",
+          "refs": [
+            [
+              "Wikipedia — Fin (extended surface)",
+              "https://en.wikipedia.org/wiki/Fin_(extended_surface)"
+            ],
+            [
+              "Wikipedia — View factor",
+              "https://en.wikipedia.org/wiki/View_factor"
+            ]
+          ]
+        }
+      ]
+    },
+    "60": {
+      "id": "wingtip-vortex-stall",
+      "subject": [
+        "항공역학"
+      ],
+      "unit": "4·5장 · 익형·유한날개",
+      "title": "3차원 유한날개 익단 와류와 받음각 실속",
+      "file": "scenes/p6_thermo_fluids.js",
+      "line": 1034,
+      "question": "날개 끝 와류는 왜 유도항력을 만들고, 받음각이 커지면 상면 유동은 어떻게 달라질까요?",
+      "variants": [
+        {
+          "id": "cruise",
+          "label": "적정 받음각(양력 + 와류)",
+          "refs": [
+            [
+              "NASA — Wingtip Vortices",
+              "https://www.grc.nasa.gov/www/k-12/airplane/vortex.html"
+            ],
+            [
+              "Wikipedia — Lift-induced drag",
+              "https://en.wikipedia.org/wiki/Lift-induced_drag"
+            ]
+          ]
+        },
+        {
+          "id": "stall",
+          "label": "고받음각 실속(상면 박리)",
+          "refs": [
+            [
+              "NASA — Wingtip Vortices",
+              "https://www.grc.nasa.gov/www/k-12/airplane/vortex.html"
+            ],
+            [
+              "Wikipedia — Lift-induced drag",
+              "https://en.wikipedia.org/wiki/Lift-induced_drag"
+            ]
+          ]
+        }
+      ]
+    },
+    "61": {
+      "id": "supersonic-cd-nozzle",
+      "subject": [
+        "항공역학",
+        "유체역학"
+      ],
+      "unit": "11장 · 압축성 유동",
+      "title": "수축-확산(De Laval) 초음속 노즐과 수직충격파",
+      "file": "scenes/p6_thermo_fluids.js",
+      "line": 1383,
+      "question": "배압이 설계값보다 높을 때 수축-확산 노즐 내부에 왜 불연속 수직충격파가 생겨 서 있을까요?",
+      "variants": [
+        {
+          "id": "design",
+          "label": "설계 초음속 팽창(출구 Ma=2.0)",
+          "refs": [
+            [
+              "NASA — Converging-Diverging Nozzle",
+              "https://www.grc.nasa.gov/www/k-12/airplane/nozzled.html"
+            ],
+            [
+              "Wikipedia — De Laval nozzle",
+              "https://en.wikipedia.org/wiki/De_Laval_nozzle"
+            ]
+          ]
+        },
+        {
+          "id": "shock",
+          "label": "과대 배압(내부 수직충격파)",
+          "refs": [
+            [
+              "NASA — Converging-Diverging Nozzle",
+              "https://www.grc.nasa.gov/www/k-12/airplane/nozzled.html"
+            ],
+            [
+              "Wikipedia — De Laval nozzle",
+              "https://en.wikipedia.org/wiki/De_Laval_nozzle"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
