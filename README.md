@@ -1,7 +1,8 @@
 # Mechanical Engineering 3D Principle Atlas (`mech-3d-atlas`)
 
 > **Live Demo:** https://mech-study-atlas.vercel.app/3d-atlas.html  
-> **Companion 28-Subject Study Platform:** https://mech-study-atlas.vercel.app/
+> **Companion 28-Subject Study Platform:** https://mech-study-atlas.vercel.app/  
+> **Companion 28-Subject Source Mirror:** https://github.com/khal1234/mech-study-atlas
 
 기계공학 **13개 과목 · 97개 장면 · 200개 인터랙티브 3D/2D 원리 모형**을 브라우저에서 직접 회전·단면 절개·조건 비교(Dual Mode)할 수 있는 순수 WebGL(Three.js) + 2D SVG 통합 도감의 **공개 클린룸 소스·검증 미러**입니다.
 
@@ -61,6 +62,6 @@ python sliders.py
 
 ## 라이선스 및 고지
 
-- 본 저장소의 자체 코드 및 빌드·검증 스크립트는 [MIT License](LICENSE)를 따릅니다.
+- 본 저장소의 자체 3D/2D 원리 모형 코드 및 빌드·검증 스크립트는 [CC BY-NC-SA 4.0](LICENSE)를 따릅니다(출처 표시·비상업적 무료 사용·수정·공유 허용, 유료화 및 상업적 이용 금지, 개작물 동일조건 유지).
 - 내장된 Three.js(`vendor/three/`)는 The Three.js Authors의 MIT 라이선스([vendor/three/LICENSE](vendor/three/LICENSE))를 따릅니다.
 - 교육용 원리 모형으로서 정성적 메커니즘 이해를 위해 치수·시간 척도를 단순화했으며, 실기계의 정밀 공차나 연속 유한요소 응력 해석을 대체하지 않습니다.

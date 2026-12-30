@@ -1,26 +1,50 @@
-MIT License
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
 
-Copyright (c) 2026 Yongseop Kim (khal1234)
+Copyright (c) 2026 khal1234
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+======================================================================
+쉬운 한국어 요약 (모두가 좋은 기능을 무료로 쓰되, 유료화·상업적 독점만 금지)
+======================================================================
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+이 저장소(mech-3d-atlas)에서 제작자가 직접 작성·구현한 3D/2D 원리 모형 코드,
+공정연출 플레이어, 빌드·검증 스크립트, 장면 메타데이터는
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0) 라이선스를 따릅니다.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. 허용 (공유 · 수정 · 재배포)
+   - 개인 학습, 연구, 비영리 교육, 동아리 활동, 기능 개선 및 2차 창작 등
+     비상업적 목적이라면 출처를 표시하고 누구나 무료로 복제·배포·수정할 수 있습니다.
 
----
-Third-Party Notice:
-- Three.js (vendor/three/): MIT License, Copyright © 2010-2024 three.js authors.
-  Full license text is included in vendor/three/LICENSE.
+2. 금지 (비상업 · NonCommercial)
+   - 본 코드·3D 모형·자료의 전부 또는 일부를 유료화(유료 강의·전자책·구독 서비스·
+     유료 앱·상업 출판물 등)하거나 상업적 이득을 주된 목적으로 사용할 수 없습니다.
+
+3. 동일조건변경허락 (ShareAlike)
+   - 본 자료·코드를 수정·변형·확장하여 재배포하는 경우에도, 다른 사람 역시
+     무료·비상업으로 이용할 수 있도록 동일한 CC BY-NC-SA 4.0 조건으로 공개해야 합니다.
+
+4. 서드파티 예외
+   - Three.js (vendor/three/): MIT License, Copyright (c) 2010-2024 three.js authors.
+     Full license text is included in vendor/three/LICENSE.
+
+======================================================================
+Official License Reference (Creative Commons Legal Code)
+======================================================================
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+- Legal Code (English, authoritative):
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+- Human-Readable Summary (Korean):
+  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko
+
+Under the following terms:
+- Attribution (BY) — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made.
+- NonCommercial (NC) — You may not use the material for commercial purposes.
+- ShareAlike (SA) — If you remix, transform, or build upon the material, you
+  must distribute your contributions under the same license as the original.
+
+Disclaimer: THE LICENSED MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED.
